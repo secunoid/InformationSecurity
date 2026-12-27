@@ -15,3 +15,8 @@ Comprehensive cybersecurity concepts, methodologies, and practical applications.
 ## Repository Structure
 
 For detailed information about repository structure and contents, refer to the accompanying documentation files.
+
+## Documentation
+
+- **Information Security - A Comprehensive Reference.adoc** - the repository's main reference document. GitHub shows `.adoc` files as plain text; render them with an AsciiDoc viewer or Asciidoctor.
+- The standalone `.adoc` files in the repository root cover DFIR tools, penetration testing tools, networking, Ansible, solution delivery and weekly security tips.
