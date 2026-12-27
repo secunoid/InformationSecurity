@@ -14,7 +14,7 @@ v0.1, 14th October, 2019
 :keywords: cybersecurity, it security, blockchain
 :imagesdir: images
 :stylesheet:
-:homepage: https://www.securityprivacyrisk.com
+:homepage: https://secunoid.com/
 '''
 
 <<<

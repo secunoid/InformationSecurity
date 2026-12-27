@@ -50,22 +50,22 @@ This document collects security tips and news items. The links date from 2021-20
 . https://www.bleepingcomputer.com/news/security/jvckenwood-hit-by-conti-ransomware-claiming-theft-of-15tb-data/[JVCKenwood hit by Conti ransomware claiming theft of 1.5TB data]
 
 == Privacy
-. https://www.trustedsec.com/blog/theyre-watching-you-protecting-yourself-from-hidden-cameras/[THEY’RE WATCHING YOU! PROTECTING YOURSELF FROM HIDDEN CAMERAS]
+. https://trustedsec.com/blog/theyre-watching-you-protecting-yourself-from-hidden-cameras/[THEY’RE WATCHING YOU! PROTECTING YOURSELF FROM HIDDEN CAMERAS]
 . https://blogs.cisco.com/security/building-consumer-confidence-through-transparency-and-control[Building Consumer Confidence Through Transparency and Control]
 
 === TTP/Frameworks/Guidelines
-. https://www.kitploit.com/2021/10/automatedlab-provisioning-solution-and.html[AutomatedLab - A Provisioning Solution And Framework That Lets You Deploy Complex Labs On HyperV And Azure With Simple PowerShell Scripts]
-. https://www.kitploit.com/2021/10/efixplorer-ida-plugin-for-uefi-firmware.html[efiXplorer - IDA Plugin For UEFI Firmware Analysis And Reverse Engineering Automation]
-. https://www.kitploit.com/2021/10/leakdb-web-scale-nosql-idempotent-cloud.html[LeakDB - Web-Scale NoSQL Idempotent Cloud-Native Big-Data Serverless Plaintext Credential Search]
-. https://www.kitploit.com/2021/10/kekeo-little-toolbox-to-play-with.html[Kekeo - A Little Toolbox To Play With Microsoft Kerberos In C]
-. https://redcanary.com/blog/intel-team/[So you're thinking about starting a cyber threat intelligence team...]
+. https://kitploit.com/en/tools/github/automatedlab/automatedlab[AutomatedLab - A Provisioning Solution And Framework That Lets You Deploy Complex Labs On HyperV And Azure With Simple PowerShell Scripts]
+. https://kitploit.com/en/tools/github/rehints/efixplorer[efiXplorer - IDA Plugin For UEFI Firmware Analysis And Reverse Engineering Automation]
+. https://kitploit.com/en/tools/github/moloch--/leakdb[LeakDB - Web-Scale NoSQL Idempotent Cloud-Native Big-Data Serverless Plaintext Credential Search]
+. https://kitploit.com/en/tools/github/gentilkiwi/kekeo[Kekeo - A Little Toolbox To Play With Microsoft Kerberos In C]
+. https://www.zscaler.com/blogs/cybersecurity-best-practices/intel-team[So you're thinking about starting a cyber threat intelligence team...]
 . https://thehackernews.com/2021/09/incentivizing-developers-is-key-to.html[Incentivizing Developers is the Key to Better Security Practices]
 . https://www.bleepingcomputer.com/news/security/cisa-releases-tool-to-help-orgs-fend-off-insider-threat-risks/[CISA releases tool to help orgs fend off insider threat risks]
 . https://www.mcafee.com/blogs/enterprise/security-operations/the-art-of-ruthless-prioritization-and-why-it-matters-for-secops/[The Art of Ruthless Prioritization and Why it Matters for SecOps]
-. https://nakedsecurity.sophos.com/2021/09/28/serious-security-lets-encrypt-gets-ready-to-go-it-alone-in-a-good-way/[Serious Security: Let’s Encrypt gets ready to go it alone (in a good way!)]
+. https://nakedsecurity.sophos.com/2021/09/28/serious-security-lets-encrypt-gets-ready-to-go-it-alone-in-a-good-way/[Serious Security: Let’s Encrypt gets ready to go it alone (in a good way!)] (link dead: redirects to the Sophos blog index, the article is no longer hosted)
 . https://www.msspalert.com/cybersecurity-services-and-products/edr-vs-ndr-vs-xdr-vs-mdr-whats-next-for-detection-and-response/[EDR vs NDR vs XDR vs MDR: What's Next for Detection and Response?]
 . https://umbrella.cisco.com/blog/remote-browser-isolation-protects-users-from-online-threats[Protecting Users From Online Threats With Remote Browser Isolation]
-. https://securityaffairs.co/wordpress/122718/security/hardening-access-via-vpn-solutions.html[NSA, CISA release guidance on hardening remote access via VPN solutions]
+. https://securityaffairs.com/122718/security/hardening-access-via-vpn-solutions.html[NSA, CISA release guidance on hardening remote access via VPN solutions]
 . https://www.kitploit.com/2021/09/kodex-privacy-and-security-engineering.html[Kodex - A Privacy And Security Engineering Toolkit: Discover, Understand, Pseudonymize, Anonymize, Encrypt And Securely Share Sensitive And Personal Data: Privacy And Security As Code]
 
 

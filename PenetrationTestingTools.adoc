@@ -65,19 +65,19 @@ Chery Tree is a note taking app
 image::SearchEnginesForSecurityProfessionals.jpg[Best Search Engines for Security Professionals and Pen Testers] 
 
 ======= Katana
-https://github.com/adnane-X-tebbaa/Katana[Katana-ds] (ds for dork_scanner) is a simple python tool that automates Google Hacking/Dorking and support Tor
+https://github.com/c4tcom/Katana[Katana-ds] (ds for dork_scanner) is a simple python tool that automates Google Hacking/Dorking and support Tor
 It becomes a more powerfull in combination with https://www.exploit-db.com/google-hacking-database[GHDB]
 
 ======= Metabigor
 Metabigor is Intelligence tool, its goal is to do OSINT tasks and more but without any API key.
 
-Link: https://www.kitploit.com/2020/02/metabigor-intelligence-tool-but-without.html
+Link: https://kitploit.com/en/tools/github/j3ssie/metabigor
 
 ======= Maltego
 
 ======= Maryam
 OWASP Maryam is an Open-source intelligence(OSINT) and Web-based Footprinting modular framework BASED on The Recon-ng and written in Python.
-Link: https://www.owasp.org/index.php/OWASP_Maryam_Project 
+Link: https://archive.owasp.org/index.php/OWASP_Maryam_Project 
 
 ======= OSI.IG
 https://github.com/th3unkn0n/osi.ig [Instagram OSINT Tool] gets a range of information from an Instagram account that you normally wouldn't be able to get from just looking at their profile
@@ -90,7 +90,7 @@ The information includes:
 * [ posts ] : accessability caption, location, timestamp, caption, picture url, etc
 
 ======= Recon_Spider
-https://github.com/Aravindha1234u/Recon_Spider[Recon_Spider] scrapes social media account details from Instagram, Facebook and Twitter. It can find details about Phone number, Email data Breach.
+https://github.com/Aravindha1234u/Probe_spider[Recon_Spider] scrapes social media account details from Instagram, Facebook and Twitter. It can find details about Phone number, Email data Breach.
 Domain module has various scans for domain check for vulnerability and spider crawlers
 Metadata Analyser
 Reverse Image Search
@@ -126,7 +126,7 @@ NOTE: masscan uses a its own custom TCP/IP stack. Anything other than simple por
 
 ====== NESSUS
 
-http://www.hackandtinker.net/2013/10/16/how-to-install-setup-and-use-nessus-on-kali/[Install Instructions]
+http://www.hackandtinker.net/2013/10/16/how-to-install-setup-and-use-nessus-on-kali/[Install Instructions] (link dead: domain no longer resolves, NXDOMAIN)
 
 ====== NMAP
 
@@ -144,7 +144,7 @@ DIRB Homepage | Kali DIRB Repo
 Author: The Dark Raver
 License: GPLv2
 
-https://tools.kali.org/web-applications/dirb 
+https://www.kali.org/tools/dirb/ 
 
 ====== Dirbuster
 
@@ -159,7 +159,7 @@ https://github.com/alienwhatever/Admin-Scanner[Admin-Scanner] - This Tool Is Des
 
 
 ====== Cryptcat
-https://tools.kali.org/maintaining-access/cryptcat[CryptCat] is a simple Unix utility which reads and writes data across network connections, using TCP or UDP protocol while encrypting the data being transmitted. It is designed to be a reliable “back-end” tool that can be used directly or easily driven by other programs and scripts. At the same time, it is a feature-rich network debugging and exploration tool, since it can create almost any kind of connection you would need and has several interesting built-in capabilities.
+https://www.kali.org/tools/cryptcat/[CryptCat] is a simple Unix utility which reads and writes data across network connections, using TCP or UDP protocol while encrypting the data being transmitted. It is designed to be a reliable “back-end” tool that can be used directly or easily driven by other programs and scripts. At the same time, it is a feature-rich network debugging and exploration tool, since it can create almost any kind of connection you would need and has several interesting built-in capabilities.
 
 ====== Netcat
 
@@ -172,7 +172,7 @@ nc -lvnp 9001
 ====== Burp Suite
 Burp Suite is a web application testing tool
 
-Use vulnerable web application from the OWASP site: https://www.owasp.org/index.php/OWASP_Vulnerable_Web_Applications_Directory_Project/Pages/Offline  
+Use vulnerable web application from the OWASP site: https://archive.owasp.org/index.php/OWASP_Vulnerable_Web_Applications_Directory_Project/Pages/Offline  
 
 ====== Cookie Crimes
 
@@ -216,7 +216,7 @@ DNScat is made of two components i.e. a server and a client. To know the working
 The client is intended to be kept running on a target machine. It’s written in C and has the least amount of the prerequisites. When you run the client, you regularly indicate a domain name. All packets will be sent to the local DNS server, which is then directed to the legitimate DNS server for that domain (which you, apparently, have control of).
 
 The server is intended to be kept running on a definitive DNS server. It’s developed in ruby and relies upon a few distinct gems. When you run it, much like the client, you indicate from which domain(s) it listens to over 53. When it gets traffic for one of those domains, it endeavours to set up a legitimate association. It gets other traffic it will automatically disregard it but, however, it can also advance it upstream.
-Link: https://www.hackingarticles.in/dnscat2-command-and-control-over-the-dns/?
+Link: https://www.hackingarticles.in/dnscat2-application-layer-cc/
 
 ====== DNSSPOOF
 
@@ -247,7 +247,7 @@ Link: https://www.blackhatethicalhacking.com/tools/thefatrat/
 
 ====== Ghidra
 Ghidra is a software reverse engineering (SRE) framework created and maintained by the National Security Agency Research Directorate. This framework includes a suite of full-featured, high-end software analysis tools that enable users to analyze compiled code on a variety of platforms including Windows, macOS, and Linux. Capabilities include disassembly, assembly, decompilation, graphing, and scripting, along with hundreds of other features. Ghidra supports a wide variety of processor instruction sets and executable formats and can be run in both user-interactive and automated modes. Users may also develop their own Ghidra plug-in components and/or scripts using Java or Python.
-Link: https://ghidra-sre.org/
+Link: https://github.com/NationalSecurityAgency/ghidra
 
 ====== Gitleaks
 
@@ -305,7 +305,7 @@ More information here: https://jqlang.org/
 [horizontal]
 Sync date & time with NTP:: sudo timedatectl set-ntp true
 Install all the tools on Kali:: sudo apt-get install kali-linux-large
-Kali Tools Listing:: https://en.kali.tools/all/
+Kali Tools Listing:: https://www.kali.org/tools/
 Update Kali:: sudo apt-get update; sudo apt-get dist-upgrade;sudo apt-get clean
 
 ====== LinEnum
@@ -341,7 +341,7 @@ Nikto is not designed as a stealthy tool. It will test a web server in the quick
 
 Not every check is a security problem, though most are. There are some items that are "info only" type checks that look for things that may not have a security flaw, but the webmaster or security engineer may not know are present on the server. These items are usually marked appropriately in the information printed. There are also some checks for unknown items which have been seen scanned for in log files.
 
-https://cirt.net/Nikto2 
+https://cirt.net/nikto/ 
 
 ====== Powershell Empire
 Empire has an inbuilt listener named http_hop which allows us to redirect our traffic to one of our another active listener after getting an agent. Thus, the name hop as it hops the agent from one listener to another in order to redirect traffic.
@@ -356,7 +356,7 @@ It uses a reflected DLL to load python interpreter from memory which is great as
 Link: https://www.hackingarticles.in/command-control-tool-pupy/
 
 ====== Responder
-This tool is first an LLMNR and NBT-NS responder, it will answer to *specific* NBT-NS (NetBIOS Name Service) queries based on their name suffix (see: http://support.microsoft.com/kb/163409). By default, the tool will only answers to File Server Service request, which is for SMB. The concept behind this, is to target our answers, and be stealthier on the network. This also helps to ensure that we don’t break legitimate NBT-NS behavior. You can set the -r option to 1 via command line if you want this tool to answer to the Workstation Service request name suffix.
+This tool is first an LLMNR and NBT-NS responder, it will answer to *specific* NBT-NS (NetBIOS Name Service) queries based on their name suffix (see: https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-brws/0c773bdd-78e2-4d8b-8b3d-b7506849847b). By default, the tool will only answers to File Server Service request, which is for SMB. The concept behind this, is to target our answers, and be stealthier on the network. This also helps to ensure that we don’t break legitimate NBT-NS behavior. You can set the -r option to 1 via command line if you want this tool to answer to the Workstation Service request name suffix.
 
 Usage Example
 Specify the IP address to redirect to (-i 192.168.1.202), enabling the WPAD rogue proxy (-w On), answers for netbios wredir (-r On), and fingerprinting (-f On):
@@ -392,7 +392,7 @@ Sublist3r is a python tool designed to enumerate subdomains of websites using OS
 
 . Download the latest version from git
 
-	git clone https://github.com/aboul3la/Sublist3r.git
+	git clone https://github.com/aboul3la/Sublist3r
 
 . Change the directory to Sublist3r:
 
@@ -418,7 +418,7 @@ License:: GPL-2+
 ====== Tokenvator
 A Tool to Elevate Privilege using Windows Tokens
 
-Link: https://blog.netspi.com/tokenvator-a-tool-to-elevate-privilege-using-windows-tokens/
+Link: https://www.netspi.com/blog/technical-blog/adversary-simulation/tokenvator-a-tool-to-elevate-privilege-using-windows-tokens/
 
 ====== TruffleHog
 

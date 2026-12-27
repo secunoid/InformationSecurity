@@ -122,7 +122,7 @@ In summary, both concepts are not only crucial in everyday risk management but b
 
 *Sources*
 
-. Due Care vs Due Diligence: What Is the Difference?. https://reciprocity.com/blog/due-care-vs-due-diligence-what-is-the-difference/.
+. Due Care vs Due Diligence: What Is the Difference?. https://www.zengrc.com/blog/due-care-vs-due-diligence-what-is-the-difference/.
 . What's the Difference? Due Diligence vs Due Care in Cybersecurity .... https://cyberinsight.co/what-is-due-diligence-vs-due-care-in-cyber-security/.
 . Cybersecurity – Due Diligence and Due Care. What are they?. https://northstarr-ltd.com/cybersecurity-due-diligence-and-due-care-what-are-they/.
 . An Overview of Due Diligence and Due Care in Cyber Security. https://library.mosse-institute.com/articles/2022/07/an-overview-of-due-diligence-and-due-care-in-cyber-security/an-overview-of-due-diligence-and-due-care-in-cyber-security.html.
@@ -364,7 +364,7 @@ Remember, security architecture is not a one-size-fits-all solution; it adapts t
 
 *Sources*
 
-. What is Security Architecture? - Definition from Techopedia. https://www.techopedia.com/definition/72/security-architecture.
+. What is Security Architecture? - Definition from Techopedia. https://www.techopedia.com/definition/72/security-architecture (link dead: HTTP 404, page removed by Techopedia).
 . What Is Security Architecture? - Palo Alto Networks. https://www.paloaltonetworks.com/cyberpedia/what-is-security-architecture.
 . Security Architecture: What it is, Benefits and Frameworks. https://www.threatintelligence.com/blog/security-architecture.
 . security architecture - Glossary | CSRC. https://csrc.nist.gov/glossary/term/security_architecture.
@@ -394,9 +394,9 @@ In summary, network architecture ensures efficient connectivity, security, and a
 
 *Sources*
 
-. What Is Network Architecture? - Cisco. https://www.cisco.com/c/en/us/solutions/enterprise-networks/what-is-network-architecture.html.
+. What Is Network Architecture? - Cisco. https://www.cisco.com/site/us/en/learn/topics/networking/what-is-network-architecture.html.
 . Network architecture - Wikipedia. https://en.wikipedia.org/wiki/Network_architecture.
-. What is Network Architecture? - Definition from Techopedia. https://www.techopedia.com/definition/8549/network-architecture.
+. What is Network Architecture? - Definition from Techopedia. https://www.techopedia.com/definition/8549/network-architecture (link dead: HTTP 404, page removed by Techopedia).
 
 ==== Application Architecture
 
@@ -464,7 +464,7 @@ In summary, system architecture is a critical aspect of designing robust, effici
 
 Source: Conversation with Bing, 5/12/2024
 . Systems architecture - Wikipedia. https://en.wikipedia.org/wiki/Systems_architecture.
-. System Architecture Definition - SEBoK. https://sebokwiki.org/wiki/System_Architecture_Definition.
+. System Architecture Definition - SEBoK. https://sebokwiki.org/wiki/System_Architecture_Design_Definition.
 . What is Systems Architecture? - reqi.io. https://reqi.io/articles/what-is-systems-architecture.
 . System Architecture - Detailed Explanation - InterviewBit. https://www.interviewbit.com/blog/system-architecture/.
 
@@ -521,7 +521,7 @@ Remember that incident response is a continuous process. Regularly test and upda
 *Sources*
 
 . A Strategic Response to Cyber Incidents in Health Care: Becoming Prepared and Resilient. https://www.beckershospitalreview.com/cybersecurity/a-strategic-response-to-cyber-incidents-in-health-care-becoming-prepared-and-resilient.html.
-. What is Incident Response? | IBM. https://www.ibm.com/topics/incident-response.
+. What is Incident Response? | IBM. https://www.ibm.com/think/topics/incident-response.
 . What is incident response? – CyberProof. https://www.cyberproof.com/cyber-101/incident-response/.
 . ITS Holding a Free Online Webinar on Incident Response. https://news.marketersmedia.com/its-holding-a-free-online-webinar-on-incident-response/89128847.
 . Armor Unveils a Disruptive Approach to Managed Detection and Response. https://finance.yahoo.com/news/armor-unveils-disruptive-approach-managed-150000081.html.
@@ -597,7 +597,7 @@ Link: https://github.com/microsoft/ApplicationInspector
 
 ==== PEpper
 An open source tool to perform malware static analysis on Portable Executable
-Link: https://github.com/Th3Hurrican3/PEpper
+Link: https://github.com/0x0be/PEpper
 
 
 === Key & Secrets Management
@@ -951,8 +951,8 @@ In summary, MITRE ATT&CK empowers organizations to better understand and defend 
 *Sources*
 
 . MITRE ATT&CK®. https://attack.mitre.org/.
-. What Is MITRE ATT&CK - Definition | VMware Glossary. https://www.vmware.com/topics/glossary/content/mitre-attack.html.
-. What is the MITRE ATT&CK Framework? | IBM. https://www.ibm.com/topics/mitre-attack.
+. What Is MITRE ATT&CK - Definition | VMware Glossary. https://www.broadcom.com/topics/mitre-attack.
+. What is the MITRE ATT&CK Framework? | IBM. https://www.ibm.com/think/topics/mitre-attack.
 . What Is the MITRE ATT&CK Framework? | Get the 101 Guide | Trellix. https://www.trellix.com/security-awareness/cybersecurity/what-is-mitre-attack-framework/.
 
 ===== Relationship between Tactics & Techniques
@@ -985,7 +985,7 @@ In summary, MITRE ATT&CK goes beyond describing attack stages; it models specifi
 
 *Sources*
 . What is the MITRE ATT&CK Framework? - An Easy Guide - SentinelOne. https://www.sentinelone.com/cybersecurity-101/mitre-attack-framework/.
-. What is the MITRE ATT&CK Framework? | IBM. https://www.ibm.com/topics/mitre-attack.
+. What is the MITRE ATT&CK Framework? | IBM. https://www.ibm.com/think/topics/mitre-attack.
 . FAQ | MITRE ATT&CK®. https://attack.mitre.org/resources/faq/.
 
 ==== Threat Scoring and Databases
@@ -1123,10 +1123,10 @@ In summary, OTX acts as the "neighborhood watch" for the global intelligence com
 Unit 42 is the global threat intelligence team at Palo Alto Networks®
 
 .. Palo Alto Unit42 website: https://unit42.paloaltonetworks.com/ 
-.. Playbook: https://pan-unit42.github.io/playbook_viewer/ 
+.. Playbook: https://github.com/pan-unit42/playbook_viewer 
 
-https://www.packetstormsecurity.com
-https://www.securityfocus.com
+https://packetstorm.news/
+https://www.securityfocus.com (site dead: the domain no longer serves SecurityFocus content, it now serves an unrelated PSIRT.COM page)
 https://www.exploit-db.com
 
 ==== Cisco Talos
@@ -1139,7 +1139,7 @@ Link: https://talosintelligence.com/
 ==== Sophos Labs
 
 
-Link: https://www.sophos.com/en-us/labs.aspx 
+Link: https://www.sophos.com/en-us/intelix 
 
 ==== STIX
 STIX (Structured Threat Information eXpression) was originally conceived as a language to describe cyber threat intelligence. This was groundbreaking at the time because it was the first language to provide a definition of cyber threat intelligence. Although it’s a bit of a fuzzy term, cyber threat intelligence generally describes information about adversaries and their behaviors that can inform defensive actions. For example, knowing that a certain adversary targets financial institutions by using specially crafted spear-phishing emails, and then delivers Trojans that will reach out to a certain set of websites that are known to be malicious, can be very helpful in defending against the attack. STIX captures that type of intelligence in a machine-readable form so that it can be shared among organizations and tools.
@@ -1193,11 +1193,11 @@ Network sniffing tool, formerly called Bro.
 
 
 ==== Reference Sites
-. https://pentestmag.com/using-the-mitre-attck-navigator-for-intelligence-gathering-pre-purple-teaming/
+. https://pentestmag.com/using-the-mitre-attck-navigator-for-intelligence-gathering-pre-purple-teaming/ (link dead: HTTP 404, article no longer published)
 . https://www.activecountermeasures.com/raspberry_pi_sensor/
 . https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA10g000000ClarCAC
 . https://gist.github.com/MSAdministrator/7a61025263e279a740835da4b205e6d0
-. https://www.twistlock.com/2019/01/02/whitelisting-blacklisting-security-strategy/
+. https://www.twistlock.com/2019/01/02/whitelisting-blacklisting-security-strategy/ (link dead: redirects to the Prisma Cloud product page, the Prisma(Twistlock) blog post is no longer hosted)
 . https://en.wikipedia.org/wiki/Domain_fronting
 . https://www.bleepingcomputer.com/news/security/teamviewer-confirms-undisclosed-breach-from-2016/
 . https://www.linkedin.com/posts/kirtaroza_cyberthreatintelligence-note-paython-activity-6600672896148959232-J-r8/
@@ -1556,7 +1556,7 @@ Five principles for Securing DevOps
 
 === OWASP Top 10 App Sec Risks
 
-The list below is the OWASP Top 10:2025 (https://owasp.org/Top10/2025/). It superseded the 2021 and 2017 editions, which had different categories.
+The list below is the OWASP Top 10:2025 (https://top10.owasp.org/2025/). It superseded the 2021 and 2017 editions, which had different categories.
 
 . A01:2025 - Broken Access Control
 . A02:2025 - Security Misconfiguration
@@ -1598,7 +1598,7 @@ A documented process must be followed to ensure compliance to https://github.com
 * Compliance
 
 === Lines of Defence
-In 2013 The Institute of Internal Auditors released a position paper titled https://na.theiia.org/standards-guidance/Public%20Documents/PP%20The%20Three%20Lines%20of%20Defense%20in%20Effective%20Risk%20Management%20and%20Control.pdf/[The Three Lines of Defence In Effective Risk Management and Contol].  This paper highlighted how an organization can manage risk and how the risk gaps can be captured across the orgnization just in case it was missed at the front lines. (The IIA replaced this 2013 paper in 2020 with the Three Lines Model, which describes the roles of the governing body and management alongside the three lines; the 2013 paper is still useful for the idea of layered oversight.)
+In 2013 The Institute of Internal Auditors released a position paper titled https://na.theiia.org/standards-guidance/Public%20Documents/PP%20The%20Three%20Lines%20of%20Defense%20in%20Effective%20Risk%20Management%20and%20Control.pdf/[The Three Lines of Defence In Effective Risk Management and Contol] (link dead: redirects to the IIA homepage, the 2013 paper is no longer hosted).  This paper highlighted how an organization can manage risk and how the risk gaps can be captured across the orgnization just in case it was missed at the front lines. (The IIA replaced this 2013 paper in 2020 with the Three Lines Model, which describes the roles of the governing body and management alongside the three lines; the 2013 paper is still useful for the idea of layered oversight.)
 
 If the frontline/operational teams miss it, then governance teams can pick it up, and if governance teams miss it then internal audit will catch that.  After internal audit it is the regulators.
 
@@ -1727,7 +1727,7 @@ Compliance function ensures that all the Industry, Governmental,  & Financial re
 
 ==== Assesment Tools
 
-Automating security assessments using CloudBXPC-W3W-TYZ-9PP-BO4G Katana: https://www.microsoft.com/security/blog/2021/08/19/automating-security-assessments-using-cloud-katana/ 
+Automating security assessments using CloudBXPC-W3W-TYZ-9PP-BO4G Katana: https://www.microsoft.com/en-us/security/blog/2021/08/19/automating-security-assessments-using-cloud-katana/ 
 
 <<<
 == Observability
@@ -1945,14 +1945,14 @@ It is key that we practise good hygiene when using online services:
 <<<
 == Powershell Reference
 
-. https://www.fireeye.com/blog/threat-research/2016/02/greater_visibilityt.html[Powershell Logging]
+. https://www.fireeye.com/blog/threat-research/2016/02/greater_visibilityt.html[Powershell Logging] (link dead: redirects to the Mandiant/Google Cloud Security page, the FireEye blog post is no longer hosted)
 . https://github.com/PowerShell[Powershell 7]
 . http://shop.oreilly.com/product/0636920024132.do[Windows Powershell Cookbook]
 . https://www.youtube.com/watch?v=plqpmZruOYk[Complete Powershell in one video-beginner to professional powershell scripting]
 . https://adamtheautomator.com/get-adobject/[Get-adobject]
 . https://lazywinadmin.com/[Lazy Windows Administrator]
 . https://www.windowscentral.com/how-create-and-run-your-first-powershell-script-file-windows-10[How to create and run a PowerShell script file on Windows 10]
-. https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/manage/component-updates/command-line-process-auditing[Command Line Process Auditing]
+. https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/component-updates/command-line-process-auditing[Command Line Process Auditing]
 . Configure IP Address on a computer
 
 	New-NetIPAddress -InterfaceAlias Ethernet -IPAddress 10.10.10.10 -PrefixLength 24 -DefaultGateway 10.10.10.1
@@ -2278,10 +2278,10 @@ image::github-repo-new.png[]
 == Cheat Sheets
 . https://www.malwarearchaeology.com/cheat-sheets[Cheat Sheets to help you in configuring your systems]
 . https://cheatography.com/tag/ir/[IR Cheat Sheets]
-. https://digital-forensics.sans.org/community/cheat-sheets[SANS DFIR Community: Cheat Sheets]
+. https://www.sans.org/posters[SANS DFIR Community: Cheat Sheets]
 . https://zeltser.com/cheat-sheets[IT and Information Security Cheat Sheets]
 . https://www.sans.org/blog/4-cheat-sheets-for-malware-analysis/[4 Cheat Sheets for Malware Analysis]
-. https://www.andreafortuna.org/2017/07/03/volatility-my-own-cheatsheet-part-2-processes-and-dlls/[Volatility Cheatsheet]
+. https://andreafortuna.org/2017/07/03/volatility-my-own-cheatsheet-part-2-processes-and-dlls/[Volatility Cheatsheet]
 
 
 <<<
@@ -2348,28 +2348,28 @@ https://lnkd.in/f8ec7z5
 
 === By Pethuraj M
 
-Following references were posted on LinkedIn by https://www.pethuraj.in https://www.pethuraj.com 
+Following references were posted on LinkedIn by https://www.pethuraj.com 
 
 • 𝗔𝘄𝗲𝘀𝗼𝗺𝗲 𝗥𝗲𝘀𝗼𝘂𝗿𝗰𝗲𝘀 𝗙𝗼𝗿 𝗟𝗲𝗮𝗿𝗻𝗶𝗻𝗴 𝗛𝗮𝗰𝗸𝗶𝗻𝗴 & 𝗣𝗲𝗻𝘁𝗲𝘀𝘁𝗶𝗻𝗴
-http://tiny.cc/s5Ig
+http://tiny.cc/s5Ig (link dead: HTTP 404)
 
 • 𝗥𝗲𝘀𝗼𝘂𝗿𝗰𝗲𝘀-𝗳𝗼𝗿-𝗹𝗲𝗮𝗿𝗻𝗶𝗻𝗴-𝗛𝗮𝗰𝗸𝗶𝗻𝗴
-http://tiny.cc/7OiG
+http://tiny.cc/7OiG (link broken: short link recycled, now redirects to unrelated content)
 
 • 𝗘𝘁𝗵𝗶𝗰𝗮𝗹 𝗛𝗮𝗰𝗸𝗶𝗻𝗴 & 𝗖𝘆𝗯𝗲𝗿 𝘀𝗲𝗰𝘂𝗿𝗶𝘁𝘆 𝗕𝗶𝗯𝗹𝗲
-http://tiny.cc/0wGg
+http://tiny.cc/0wGg (link broken: short link recycled, now redirects to unrelated content)
 
 • 𝗖𝘆𝗯𝗲𝗿 𝗦𝗲𝗰𝘂𝗿𝗶𝘁𝘆 𝗥𝗲𝘀𝗼𝘂𝗿𝗰𝗲𝘀
-http://tiny.cc/m6Ig
+http://tiny.cc/m6Ig (link broken: short link recycled, now redirects to unrelated content)
 
 • 𝗔𝘄𝗲𝘀𝗼𝗺𝗲 𝗛𝗮𝗰𝗸𝗶𝗻𝗴 𝗥𝗲𝘀𝗼𝘂𝗿𝗰𝗲𝘀
-http://tiny.cc/pqJg
+http://tiny.cc/pqJg (link broken: short link recycled, now redirects to unrelated content)
 
 • 𝗲𝘁𝗵𝗶𝗰𝗮𝗹-𝗵𝗮𝗰𝗸𝗶𝗻𝗴-𝗿𝗲𝗽𝗼𝘀𝗶𝘁𝗼𝗿𝘆
-http://tiny.cc/IqYg
+http://tiny.cc/IqYg (link dead: HTTP 404)
 
 • 𝗙𝗿𝗲𝗲 𝗘𝘁𝗵𝗶𝗰𝗮𝗹 𝗛𝗮𝗰𝗸𝗶𝗻𝗴 𝗲𝗕𝗼𝗼𝗸𝘀
-http://tiny.cc/b6Rg
+http://tiny.cc/b6Rg (link dead: HTTP 404)
 
 
 #cybersecurity #hackerone #bugcrowd #wapt #pentest #security #hacking #pentesting #bugbounty #owasp #burpsuite #ceh #oscp #ethicalhacking #infosec
@@ -2402,7 +2402,7 @@ WPAD:: Web Proxy Auto Discovery Protocol
 [bibliography]
 == References & Links
 
-. Writing Position Papers: http://www.studygs.net/wrtstr9.htm 
+. Writing Position Papers: https://www.studygs.net/7-steps-to-master-the-art-of-writing-position-papers/ 
 . Cover Page graphic: https://www.pinterest.com/pin/352758583290504850/ 
 . https://www.avg.com/en/signal/what-is-malware[What is Malware?]
 . https://gowthams.gitbook.io/bughunter-handbook/[Bug Hunter Handbook]
