@@ -30,7 +30,7 @@ This document covers penetration testing tools
 
 ===== Documentation
 ====== CherryTree
-Chery Tree is a note taking app
+CherryTree is a note taking app
 
 ===== Reconnaissance
 . Open Source Intelligence Gathering
@@ -66,7 +66,7 @@ image::SearchEnginesForSecurityProfessionals.jpg[Best Search Engines for Securit
 
 ======= Katana
 https://github.com/c4tcom/Katana[Katana-ds] (ds for dork_scanner) is a simple python tool that automates Google Hacking/Dorking and support Tor
-It becomes a more powerfull in combination with https://www.exploit-db.com/google-hacking-database[GHDB]
+It becomes a more powerful in combination with https://www.exploit-db.com/google-hacking-database[GHDB]
 
 ======= Metabigor
 Metabigor is Intelligence tool, its goal is to do OSINT tasks and more but without any API key.
@@ -87,7 +87,7 @@ The information includes:
 * [ profile ] : user id, followers / following, number of uploads, profile img URL, business enum, external URL, joined Recently, etc
 * [ tags & mentions ] : most used hashtags and mentioned accounts
 * [ email ] : if any email is used any where it'll be displayed
-* [ posts ] : accessability caption, location, timestamp, caption, picture url, etc
+* [ posts ] : accessibility caption, location, timestamp, caption, picture url, etc
 
 ======= Recon_Spider
 https://github.com/Aravindha1234u/Probe_spider[Recon_Spider] scrapes social media account details from Instagram, Facebook and Twitter. It can find details about Phone number, Email data Breach.
@@ -100,7 +100,7 @@ IP2Proxy checks whether provided ip uses any kind of Proxy/VPN if any then check
 Torrent Download History
 Tool is currently available only in Command Line Interface (CLI)
 
-Its public to use with your own api keys
+It's public to use with your own api keys
 
 ======= Shodan
 . Shodan is a search engine for devices connected to internet
@@ -122,7 +122,7 @@ It's input/output is similar to nmap, the most famous port scanner. When in doub
 
 Internally, it uses asynchronous transmissions, similar to port scanners like scanrand, unicornscan, and ZMap. It's more flexible, allowing arbitrary port and address ranges.
 
-NOTE: masscan uses a its own custom TCP/IP stack. Anything other than simple port scans may cause conflict with the local TCP/IP stack. This means you need to either the --src-ip option to run from a different IP address, or use --src-port to configure which source ports masscan uses, then also configure the internal firewall (like pf or iptables) to firewall those ports from the rest of the operating system.
+NOTE: masscan uses its own custom TCP/IP stack. Anything other than simple port scans may cause conflict with the local TCP/IP stack. This means you need to either the --src-ip option to run from a different IP address, or use --src-port to configure which source ports masscan uses, then also configure the internal firewall (like pf or iptables) to firewall those ports from the rest of the operating system.
 
 ====== NESSUS
 
@@ -221,7 +221,7 @@ Link: https://www.hackingarticles.in/dnscat2-application-layer-cc/
 ====== DNSSPOOF
 
 ====== Empire
-Empire 3.0 is a post-exploitation framework that includes a pure-PowerShell 2.0 Windows agent, and compatibility with Python 2.x/3.x Linux/OS X agents. It is the merger of the previous PowerShell Empire and Python EmPyre projects. The framework offers cryptologically-secure communications and a flexible architecture. On the PowerShell side, Empire implements the ability to run PowerShell agents without needing powershell.exe, rapidly deployable post-exploitation modules ranging from key loggers to Mimikatz, and adaptable communications to evade network detection, all wrapped up in a usability-focused framework. PowerShell Empire premiered at BSidesLV in 2015 and Python EmPyre premeiered at HackMiami 2016. BC-Security presented updates to further evade Microsoft Antimalware Scan Interface (AMSI) and JA3/S signatures at DEF CON 27.
+Empire 3.0 is a post-exploitation framework that includes a pure-PowerShell 2.0 Windows agent, and compatibility with Python 2.x/3.x Linux/OS X agents. It is the merger of the previous PowerShell Empire and Python EmPyre projects. The framework offers cryptologically-secure communications and a flexible architecture. On the PowerShell side, Empire implements the ability to run PowerShell agents without needing powershell.exe, rapidly deployable post-exploitation modules ranging from key loggers to Mimikatz, and adaptable communications to evade network detection, all wrapped up in a usability-focused framework. PowerShell Empire premiered at BSidesLV in 2015 and Python EmPyre premiered at HackMiami 2016. BC-Security presented updates to further evade Microsoft Antimalware Scan Interface (AMSI) and JA3/S signatures at DEF CON 27.
 
 Empire relies heavily on the work from several other projects for its underlying functionality. We have tried to call out a few of those people we've interacted with heavily here and have included author/reference link information in the source of each Empire module as appropriate. If we have failed to properly cite existing or prior work, please let us know at Empire@BC-Security.org.
 
@@ -240,7 +240,7 @@ Shows exif data about a file.   To ensure you get the correct date time meta dat
 evilarc.py is an archiving tool that allows for folder manipulation.
 
 ====== FatRat
-TheFatRat by Edo Maland, is a massive exploiting tool which compiles a malware with famous payloads, generate backdoor that allows easy post exploitation attacks such as browser attacks etc.. and then the compiled maware can be executed on Linux , Windows , Mac and Android. TheFatRat Provides An Easy way to create Backdoors and Payload which can bypass most anti-virus.
+TheFatRat by Edo Maland, is a massive exploiting tool which compiles a malware with famous payloads, generate backdoor that allows easy post exploitation attacks such as browser attacks etc.. and then the compiled malware can be executed on Linux , Windows , Mac and Android. TheFatRat Provides An Easy way to create Backdoors and Payload which can bypass most anti-virus.
 
 Link: https://www.blackhatethicalhacking.com/tools/thefatrat/
 
@@ -269,8 +269,8 @@ Usage
 Scan a website (-u http://192.168.0.155/) for directories using a wordlist (-w /usr/share/wordlists/dirb/common.txt) and print the full URLs of discovered paths (-e):
 
 	*Using dirb word lists* gobuster dir -u http://192.168.0.155/ -w /usr/share/wordlists/dirb/common.txt -o filename.txt
-	*Using dirbuster word lists* gobuster dir -u http://192.168.0.155/ -w /usr/share/wordlists/dirbuster/directgory-list-2.3-medium.txt -o filename.txt
-	*Using a cookie* gobuster dir -u http://192.168.0.155/ -w /usr/share/wordlists/dirbuster/directgory-list-2.3-medium.txt -o filename.txt -c 'cookievariable=valie'
+	*Using dirbuster word lists* gobuster dir -u http://192.168.0.155/ -w /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt -o filename.txt
+	*Using a cookie* gobuster dir -u http://192.168.0.155/ -w /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt -o filename.txt -c 'cookievariable=value'
 
 
 [horizontal]
@@ -322,7 +322,7 @@ Link: https://github.com/sc0tfree/mentalist/blob/master/README.md
 ====== Metasploit
 
 [horizontal]
-On Kali metasploit is in this directory:: /usr/share/metssploit-framework
+On Kali metasploit is in this directory:: /usr/share/metasploit-framework
 To Update metasploit:: apt update; apt install metasploit-framework
 Metasploit Online Database:: https://www.rapid7.com/db/modules
 
@@ -363,7 +363,7 @@ Specify the IP address to redirect to (-i 192.168.1.202), enabling the WPAD rogu
 
 	responder -i 192.168.1.202 -w On -r On -f On
 
-====== Sbmclient
+====== Smbclient
 
 ====== Sharp Cookie Monster
 

@@ -72,11 +72,11 @@ The foundation of information security is based on three pillars also known as t
 . Availability
 
 === Why is the triad important?
-What is the the topic of discussion, *Information Security* , there two key words here *information* and *security*, viz a viz securing information.
+What is the topic of discussion, *Information Security* , there two key words here *information* and *security*, viz a viz securing information.
 
 You have to condition yourself to always think about what protecting,  the *information*.  Once you get this concept the rest is easy.
 
-Then think of how does this information move in the environment.  Information of any type goes through follwoing lifecycle stages, also knows as CRUD:
+Then think of how does this information move in the environment.  Information of any type goes through following lifecycle stages, also knows as CRUD:
 
 . Create
 . Read
@@ -93,11 +93,11 @@ NIST defines "Confidentiality" as Preserving authorized restrictions on informat
 NIST defines "Integrity" as Guarding against improper information modification or destruction, and includes ensuring information non-repudiation and authenticity.
 
 ==== Availability
-NIST devines "Availability" as Ensuring timely and reliable access to and use of information.
+NIST defines "Availability" as Ensuring timely and reliable access to and use of information.
 
 
 <<<
-== Due Care & Due Deligence
+== Due Care & Due Diligence
 Understanding the nuances between **“due care”** and **“due diligence”** is essential for effective risk management, especially in the complex domain of **cybersecurity**. While both terms are pivotal in establishing a robust security posture for risk mitigation, they differ significantly in their application and focus.
 
 . **Due Care**:
@@ -283,7 +283,7 @@ image::InformationSecurityProgram.png[]
 Before any solution is implemented, a security policy must be created to ensure all the industry, regulatory,  and other compliance requirements are documented.  This document will provide the security requirements to ensure the deployment is secure. All the requirements should be very high level without delving into implementation details.
 
 === Security Metrics
-To ensure the success of a information security program, following metrics should be tracked over at least a year.
+To ensure the success of an information security program, following metrics should be tracked over at least a year.
 
 Most Important ones at the top
 
@@ -346,7 +346,7 @@ The Windows Server 2003 / IIS 6-era checklist formerly reproduced here (its acco
 === Security Strategy
 
 === Security Roadmap
-Roadmap is the *how* the security strategy will be implemented.  The roadmap would become the Cyber Security Program which will contain multiple projrects over multiple years to realize the *security strategy*
+Roadmap is the *how* the security strategy will be implemented.  The roadmap would become the Cyber Security Program which will contain multiple projects over multiple years to realize the *security strategy*
 
 === Security Architecture
 
@@ -476,7 +476,7 @@ https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-arch
 
 https://github.com/aws-samples/aws-security-reference-architecture-examples[AWS Security Reference Architecture Examples Github Repository]
 
-image::AWSSRA.png[title="AWS Security Reference Architecure]
+image::AWSSRA.png[title="AWS Security Reference Architecture]
 
 ====== AWS Security Services
 
@@ -536,7 +536,7 @@ Cryptographic Blinding
 <<<
 == Digital Identity
 
-Digital Identity is a bridge that connects the physical and the digital world.  You can call them Personna's in a digital world.
+Digital Identity is a bridge that connects the physical and the digital world.  You can call them Personas in a digital world.
 
 Cost of financial intermediation is been going up due to regulation.
 
@@ -592,7 +592,7 @@ Microsoft Application Inspector is a software source code analysis tool that hel
 
 Application Inspector is different from traditional static analysis tools in that it doesn't attempt to identify "good" or "bad" patterns; it simply reports what it finds against a set of over 400 rule patterns for feature detection including features that impact security such as the use of cryptography and more. This can be extremely helpful in reducing the time needed to determine what Open Source or other components do by examining the source directly rather than trusting to limited documentation or recommendations.
 
-The tool supports scanning various programming languages including C, C++, C#, Java, JavaScript, HTML, Python, Objective-C, Go, Ruby, PowerShell and more and can scan projects with mixed langauge files. It also includes HTML, JSON and text output formats
+The tool supports scanning various programming languages including C, C++, C#, Java, JavaScript, HTML, Python, Objective-C, Go, Ruby, PowerShell and more and can scan projects with mixed language files. It also includes HTML, JSON and text output formats
 Link: https://github.com/microsoft/ApplicationInspector
 
 ==== PEpper
@@ -634,7 +634,7 @@ Policy considerations
 . Are templates required/enforced?
 . How is IaC testing and protection incorporated?
 . Who reviews/approves?
-. Inspecting E-W and N-S traffict/from containers, clusters, and pods
+. Inspecting E-W and N-S traffic/from containers, clusters, and pods
 . Separation of duties?
 . Common controls
 
@@ -660,7 +660,7 @@ A container environment consists of components that increase your attack surface
 .. Monitor network payloads
 .. Monitor the host
 . Orchestration Platforms: manage container lifecycle (Kubernetes, Docker, OCP)
-.. Set limits on provileged users
+.. Set limits on privileged users
 .. Set limits on amounts of privilege you provide
 .. Host running the orchestration platform
 . Host OS that manages the Docker Daemon and Docker Client
@@ -672,7 +672,7 @@ A container environment consists of components that increase your attack surface
 DockerBench tests containers
 OpenSCAP
 aqua
-synk
+Snyk
 sysdig
 
 === Container Monitoring
@@ -684,14 +684,14 @@ Cilium
 === Kubernetes
 How do I run my workloads securely in Kubernetes to:
 
-. Code frum untrusted registries
+. Code from untrusted registries
 . Vulnerabilities in tools of OS or code libraries
 . Bloated Base Images
 
 Prevent it by:
 
 . Use approved lean images
-. Create list of trusted registires
+. Create list of trusted registries
 . Image Scanning
 . Do not run containers with root
 . Avoid running privileged pods
@@ -701,7 +701,7 @@ Prevent it by:
 . Secure Communication between pods
 .. Network Policies
 .. Firewalls for Pods
-.. Namespaces, keep resources and teams seperate from each other
+.. Namespaces, keep resources and teams separate from each other
 .. Service Mesh, takes the logic of communication between services from app code to network layer
 ... mTLS
 ... Communication Rules
@@ -718,7 +718,7 @@ Prevent it by:
 ... Certificates in Kubernetes
 ... Client certificates for human users
 ... Service Accounts for non-human users
-. Securing Access t K8s cluster
+. Securing Access to K8s cluster
 .. Do not use NodePort
 .. LoadBalancer is better
 .. Ingress - even better
@@ -749,17 +749,17 @@ Taxonomy is important as it ensures industry standard terms are used when talkin
 image::TypesOfAttacks.jpg[]
 
 ===== Social Engineering Attacks
-* *Phishing* The perpatrator send an email or text to the target, seeking valuable information
+* *Phishing* The perpetrator sends an email or text to the target, seeking valuable information
 
-* *Vishing* The perpatrator makes a fradulent phone calls to the target, seeking valuable information
+* *Vishing* The perpetrator makes fraudulent phone calls to the target, seeking valuable information
 
-* *Baiting* Baiting attacks use a false promise to pique a victims's curiosity.  They lure users into a trap that steals their personal information.
+* *Baiting* Baiting attacks use a false promise to pique a victim's curiosity.  They lure users into a trap that steals their personal information.
 
-* *Quid pro quo* The perpatratpr makes random calls to a company's employees offering a service or a benefit in exchange for information or access
+* *Quid pro quo* The perpetrator makes random calls to a company's employees offering a service or a benefit in exchange for information or access
 
-* *Pretexting* It is often initiated by a perpatrator pretending to need sensitive information from a victim so as to perform a critical task.  The success rate of this attack heavily depends on the attackers ability to build trust.
+* *Pretexting* It is often initiated by a perpetrator pretending to need sensitive information from a victim so as to perform a critical task.  The success rate of this attack heavily depends on the attackers ability to build trust.
 
-* *Watering Hole* The perpetrator injects malicious code into the web pages that the targets visit.  Once a victim visits the page on the compromised website, a backdoor Trojan is installed on thier computer.
+* *Watering Hole* The perpetrator injects malicious code into the web pages that the targets visit.  Once a victim visits the page on the compromised website, a backdoor Trojan is installed on their computer.
 
 ==== Malware
 A malware is any piece of software that was written with the intent of damaging devices, stealing data, and generally causing a mess. Viruses, Trojans, spyware, and ransomware are among the different kinds of malware.
@@ -813,7 +813,7 @@ Penetration testing involves following steps:
 . Produce a report that identifies vulnerabilities, which ones were exploited, what was the outcome of exploitation and suggest high level remediation steps.
 
 There are three approaches to Penetration Tests:
-. Black Box: No knowledge of th infrastructure.
+. Black Box: No knowledge of the infrastructure.
 . White Box: Full knowledge of the infrastructure.
 . Grey Box: Some knowledge of the infrastructure.
 
@@ -825,7 +825,7 @@ Penetration Tests can include following scopes:
 . Cloud
 . Social
 
-I have created a seperate document listing some of the https://github.com/secunoid/InformationSecurity/blob/master/PenetrationTestingTools.adoc[Penetration Testing Tools] that we have used.
+I have created a separate document listing some of the https://github.com/secunoid/InformationSecurity/blob/master/PenetrationTestingTools.adoc[Penetration Testing Tools] that we have used.
 
 ==== Pentest Program
 Establish a Pentest Program to ensure full coverage of assets and identify the depth of coverage needed for each asset.
@@ -875,7 +875,7 @@ Blue team assessment is usually a test of the teams' ability to identify and def
 
 ==== Purple Team
 * Collaborative Security
-* Reand & Blue Teams Function Together
+* Red & Blue Teams Function Together
 * Cooperate to improve/test detection
 * Vulnerability Scanning & Pen Testing
 
@@ -1033,7 +1033,7 @@ DREAD methodology is used to rate, compare and prioritize the severity of risk p
 * **A**ffected Users
 * **D**iscoverability
 
-DREAD Risk = (Damage + Reproduciblity + Exploitability + Affected Users + Discoverability) / 5. Calculation always produces a number between 0 and 10. Higher the number means more serious the risk is.
+DREAD Risk = (Damage + Reproducibility + Exploitability + Affected Users + Discoverability) / 5. Calculation always produces a number between 0 and 10. Higher the number means more serious the risk is.
 
 Following is a customized mathematical approach to implement DREAD methodology:-
 
@@ -1059,7 +1059,7 @@ How easy is it to reproduce the threat exploit?
 What is needed to exploit this threat?
 
 * 2.5 = Advanced programming and networking knowledge, with custom or advanced attack tools.
-* 5 = Exploit exits in public, using available attack tools.
+* 5 = Exploit exists in public, using available attack tools.
 * 9 = A Web Application Proxy tool
 * 10 = Just a web browser
 
@@ -1083,7 +1083,7 @@ How easy is it to discover this threat?
 DREAD methodology can be customized to cater the needs of your application, during consultancy engagements it should be approved from the client before starting the security assessment so that after you perform the analysis the results produced by DREAD couldn’t be challenged.
 
 === Threat Intelligence
-This is the key methodology that every cyber security practictioner should be familiar with.  It ensures that one stays in sync with all the activites of threat actors and use that information to proactively protect their environments.
+This is the key methodology that every cyber security practitioner should be familiar with.  It ensures that one stays in sync with all the activities of threat actors and use that information to proactively protect their environments.
 
 ==== Search Engines
 
@@ -1130,9 +1130,9 @@ https://www.securityfocus.com (site dead: the domain no longer serves SecurityFo
 https://www.exploit-db.com
 
 ==== Cisco Talos
-Cisco Talos Intelligence Group is one of the largest commercial threat intelligence teams in the world, comprised of world-class researchers, analysits and engineers.  These teams are supposed by unrivaled telemetry and sophisticated systems to create accurate, rapid and actionable threat intelligence for Cisco Customers, products and services.  Talos defends Cisco customers against knowns and emerging threats, discovers new vulnerabilities in common software, and interdicts threats in the wild beofre they can further harm the internet at large.  Talos maintains the official rules sets of Snort.org, ClamAV, and SpanCop, in addition to releasing many open-source research and analysis tools.
+Cisco Talos Intelligence Group is one of the largest commercial threat intelligence teams in the world, comprised of world-class researchers, analysts and engineers.  These teams are supposed by unrivaled telemetry and sophisticated systems to create accurate, rapid and actionable threat intelligence for Cisco Customers, products and services.  Talos defends Cisco customers against knowns and emerging threats, discovers new vulnerabilities in common software, and interdicts threats in the wild before they can further harm the internet at large.  Talos maintains the official rules sets of Snort.org, ClamAV, and SpamCop, in addition to releasing many open-source research and analysis tools.
 
-Talos was formed by combining SourceFire's Vulnerability Research Team, the Cisco Threat Research and Communications group, and the Cisco Security Applications Group.  The combined expertise is backed by a sophisticated infrastrucutre, and Cisco's unrivaled telemetry of data that spans across networks, endpoints, cloud environments, virtual systems, and daily web and email traffic.
+Talos was formed by combining SourceFire's Vulnerability Research Team, the Cisco Threat Research and Communications group, and the Cisco Security Applications Group.  The combined expertise is backed by a sophisticated infrastructure, and Cisco's unrivaled telemetry of data that spans across networks, endpoints, cloud environments, virtual systems, and daily web and email traffic.
 
 Link: https://talosintelligence.com/ 
 
@@ -1216,7 +1216,7 @@ Vulnerability: Is a weakness that allows a threat to compromise the security of 
 *Risk*: Likelihood of a threat source to exploit a vulnerability to target a critical asset and impact a business negatively.
 Controls, safeguards, countermeasures are implemented to reduce the risk.
 
-=== Bug Bounty / Crowsourced Security Platforms
+=== Bug Bounty / Crowdsourced Security Platforms
 . Hackerone
 . Bugcrowd
 . Synack
@@ -1241,12 +1241,12 @@ Controls, safeguards, countermeasures are implemented to reduce the risk.
 
 Here is a list of https://github.com/secunoid/InformationSecurity/blob/master/DFIRTools.adoc[DFIR Tools] that can be used when responding to incidents.
 
-Use https://github.com/secunoid/InformationSecurity/blob/master/Templates/SecurityThreatAssessment-IncidentResponseReport-Template-v01.odt[Security Threat Assessment & Incident Response Report Template] to establish an incident timeline and remeidation.
+Use https://github.com/secunoid/InformationSecurity/blob/master/Templates/SecurityThreatAssessment-IncidentResponseReport-Template-v01.odt[Security Threat Assessment & Incident Response Report Template] to establish an incident timeline and remediation.
 
 === Preparation
 . Know your tools, practise, practise, practise
 . Have procedures on when and how to use your tools
-. There are differences on how to respond to an incident based on based on environment, hence ensure you are familiar with the environment and know which tools to use.  You should have a playbook for each environment. Some to of environments are:
+. There are differences on how to respond to an incident based on environment, hence ensure you are familiar with the environment and know which tools to use.  You should have a playbook for each environment. Some to of environments are:
 .. On Premise
 .. Azure
 .. GCP
@@ -1281,7 +1281,7 @@ Following log types are important:
 . Events concerning services
 .. 7045 - Code for new service installed, should be a low frequency event.
 .. 7009 - Service failed to start, what should be running and is not.
-.. 7035/7036 - Services being tampered with for malicious purposes. Look for services that have no descrption, and have image path that is in a non standard directory.  DLL is in the same directory as exe, which is a side loading technique. Check for start type, if it is changed to 2, which is auto start. Type 10 means that the service is running under user account authority.
+.. 7035/7036 - Services being tampered with for malicious purposes. Look for services that have no description, and have image path that is in a non standard directory.  DLL is in the same directory as exe, which is a side loading technique. Check for start type, if it is changed to 2, which is auto start. Type 10 means that the service is running under user account authority.
 .. 601 - Attempt to install a service
 .. 7034 - Service has crashed unexpectedly
 . Events concerning schedules tasks
@@ -1290,7 +1290,7 @@ Following log types are important:
 .. 4701/4699 
 .. 4700 - A scheduled task has been enabled.
 
-Scheduled tasks with abnormal names or directories.  Attackers usually create a verly long task name.  Check the command syntax.
+Scheduled tasks with abnormal names or directories.  Attackers usually create a very long task name.  Check the command syntax.
 
 
 
@@ -1305,7 +1305,7 @@ Source: https://www.youtube.com/watch?v=NUD-LXUE4tM
 *Enterprise Architecture* is documentation describing the structure and behaviour of an enterprise including its information systems.  Also a process for describing an enterprise(including its information systems), then planning and governing changes to improve the integrity and flexibility of the enterprise.
 
 Frameworks provide guidelines on how to implement enterprise architecture.  Frameworks address following areas:
-* Content (strcuture, metamodel)
+* Content (structure, metamodel)
 * Process (activities)
 * Organization (roles, people)
 
@@ -1319,7 +1319,7 @@ Some of the frameworks are:
 
 Large organizations are complex, hence they can be broken down into following typical domains
 
-. Business (Why organization exisit, objectives, goals, strategic thinking, capabilities, processes, functions, organizatinal structure)
+. Business (Why organization exist, objectives, goals, strategic thinking, capabilities, processes, functions, organizational structure)
 . Data
 . Application(s)
 . Technology
@@ -1345,15 +1345,15 @@ It also helps to deliver security infrastructure solutions that help critical bu
 
 The SABSA methodology provides guidance for aligning architecture with business value, it also addresses a critical need for greater integration between security and enterprise architecture within organizations.
 
-With SABASA organizations can achieve that important risk reward balance using a range of frameworks, models, methods, and process to manage risk and measure performance.
+With SABSA organizations can achieve that important risk reward balance using a range of frameworks, models, methods, and process to manage risk and measure performance.
 
 The SABSA model is the key to this and covers the whole lifecycle of operational capabilities.  The SABSA model has six layers:
 
 . Contextual Architecture: The Business View (Business wisdom and business decision making)
-. Conceptual Architecture: The Architect's vision (The 'big picture', business attributes profiel and risk objectives)
+. Conceptual Architecture: The Architect's vision (The 'big picture', business attributes profile and risk objectives)
 . Logical Architecture: The Designers Vision (Information, services, processes, applications)
 . Physical Architecture: The builders/constructors view(Data mechanisms, infrastructure, platforms)
-. Component Architecture: The Trademan's View (Products, Tools, Specific Standards, Technologies)
+. Component Architecture: The Tradesman's View (Products, Tools, Specific Standards, Technologies)
 . Security Services Management Architecture: The Service Manager's view (Service management activities, processes and monitoring)
 
 Each of the layers of the architecture model are supported by a vertical analysis based on six key questions
@@ -1525,7 +1525,7 @@ image::knowyourapplication.png[title="Know your application"]
 
 The benefits of DEVSECOPS are:
 
-* Observability throughout the varios stages of a user story. IDEA --> CODE --> BUILD --> DEPLOY --> MANAGE --> LEARN
+* Observability throughout the various stages of a user story. IDEA --> CODE --> BUILD --> DEPLOY --> MANAGE --> LEARN
 * Traceability
 * Confidence
 * Compliance
@@ -1544,11 +1544,11 @@ Teams who are considering DevSecOps should think about:
 
 * Frameworks & Tools
 * Automating core security tasks
-* Embedding securit controls and processes
+* Embedding security controls and processes
 
 Five principles for Securing DevOps
 
-* Automate Security Into you DevOps process
+* Automate Security Into your DevOps process
 * Integration to fail quickly
 * No false Alarms
 * Build Security Champions
@@ -1569,7 +1569,7 @@ The list below is the OWASP Top 10:2025 (https://top10.owasp.org/2025/). It supe
 . A09:2025 - Security Logging and Alerting Failures
 . A10:2025 - Mishandling of Exceptional Conditions
 
-=== Real-Word Top 10 Attacks
+=== Real-World Top 10 Attacks
 
 . Direct Object Reference
 . Forceful Browsing
@@ -1577,9 +1577,9 @@ The list below is the OWASP Top 10:2025 (https://top10.owasp.org/2025/). It supe
 . Command Injection
 . Feature Abuse
 . Evasion Techniques
-. Subdomin Takeover
+. Subdomain Takeover
 . Misconfiguration
-. Cross Site Scription
+. Cross Site Scripting
 . SQL Injection 
 
 <<<
@@ -1598,7 +1598,7 @@ A documented process must be followed to ensure compliance to https://github.com
 * Compliance
 
 === Lines of Defence
-In 2013 The Institute of Internal Auditors released a position paper titled https://na.theiia.org/standards-guidance/Public%20Documents/PP%20The%20Three%20Lines%20of%20Defense%20in%20Effective%20Risk%20Management%20and%20Control.pdf/[The Three Lines of Defence In Effective Risk Management and Contol] (link dead: redirects to the IIA homepage, the 2013 paper is no longer hosted).  This paper highlighted how an organization can manage risk and how the risk gaps can be captured across the orgnization just in case it was missed at the front lines. (The IIA replaced this 2013 paper in 2020 with the Three Lines Model, which describes the roles of the governing body and management alongside the three lines; the 2013 paper is still useful for the idea of layered oversight.)
+In 2013 The Institute of Internal Auditors released a position paper titled https://na.theiia.org/standards-guidance/Public%20Documents/PP%20The%20Three%20Lines%20of%20Defense%20in%20Effective%20Risk%20Management%20and%20Control.pdf/[The Three Lines of Defence In Effective Risk Management and Control] (link dead: redirects to the IIA homepage, the 2013 paper is no longer hosted).  This paper highlighted how an organization can manage risk and how the risk gaps can be captured across the organization just in case it was missed at the front lines. (The IIA replaced this 2013 paper in 2020 with the Three Lines Model, which describes the roles of the governing body and management alongside the three lines; the 2013 paper is still useful for the idea of layered oversight.)
 
 If the frontline/operational teams miss it, then governance teams can pick it up, and if governance teams miss it then internal audit will catch that.  After internal audit it is the regulators.
 
@@ -1688,7 +1688,7 @@ The benefits of IRM include:
 
 Overall, IRM enables organizations to manage risks in a more effective and efficient way, supporting long-term success and sustainability.
 
-=== Opertional Risk Management
+=== Operational Risk Management
 
 Operational risk management (ORM) is a systematic approach to identify, assess, and mitigate the risks associated with an organization's operations. It involves identifying potential risks, evaluating their likelihood and impact, and implementing controls to reduce or eliminate them. ORM aims to minimize losses and maximize opportunities, ensuring the organization can achieve its objectives.
 
@@ -1725,7 +1725,7 @@ Operational risk management, which entails incorporating operational risk manage
 === Compliance
 Compliance function ensures that all the Industry, Governmental,  & Financial requirements are adhered to.
 
-==== Assesment Tools
+==== Assessment Tools
 
 Automating security assessments using CloudBXPC-W3W-TYZ-9PP-BO4G Katana: https://www.microsoft.com/en-us/security/blog/2021/08/19/automating-security-assessments-using-cloud-katana/ 
 
@@ -1747,29 +1747,29 @@ The image above depicts how you should organize your area, capability, and techn
 == Leadership
 Having the right leadership at every level is key to the success of an organization.  This starts all the way from the top.  Leading a team is just like tending to a garden, that needs constant grooming, support and care.  It is this capability that helps the leader identify any issues and correct them before they get out of control.
 
-Building high performing teams entirely depends on the leader.  The leader must understand they they have to deliverables are and then build their team based on business requriements to ensure alignment with business.
+Building high performing teams entirely depends on the leader.  The leader must understand they have to deliverables are and then build their team based on business requirements to ensure alignment with business.
 
-One, is that the leader hires team members who are domian experts and also have experience developing high performing teams.
+One, is that the leader hires team members who are domain experts and also have experience developing high performing teams.
 
 Two, is that the leader is also a domain expert and is willing to groom and coach team members into the role they need to be in.
 
-In each case leader is they key, they should know enough about business and domains to lead and coach the teams.
+In each case leader is the key, they should know enough about business and domains to lead and coach the teams.
 
 === Leader vs Manager
-A manager typically ensures tasks are assigned and delivered on time.  A leader on the other hand is someone who provides direction to the organization and the team.  A Leader invests time and energy in grooming and coaching their team members to be successful in their career at the current organization and also in their future endavours.
+A manager typically ensures tasks are assigned and delivered on time.  A leader on the other hand is someone who provides direction to the organization and the team.  A Leader invests time and energy in grooming and coaching their team members to be successful in their career at the current organization and also in their future endeavours.
 
 === Why do team members leave?
 Here are some of the reasons that might cause team members to leave an organization.
 
 ==== Not cultivating the team member
-Giving someone a title does not mean that they know exactly what is required.  To set the team member(s) for success the leader has to understand which key ingredients the team member is missing to fulfill the role.  Then come up with a plan to to coach them to build and/or strengthen those capabilities and slowly move them into higher roles.
+Giving someone a title does not mean that they know exactly what is required.  To set the team member(s) for success the leader has to understand which key ingredients the team member is missing to fulfill the role.  Then come up with a plan to coach them to build and/or strengthen those capabilities and slowly move them into higher roles.
 
 Inexperienced leaders often make this mistake of promoting a team member to a role without any coaching and skillset development.  Nine out of ten times, the leader has pretty much set the team member for failure and this also becomes the cause of stress and anxiety for the team member.  The team member ends up in meeting where they are expected for deliverables which they have never produced and have no idea on how to produce them.  Since the leader themselves are inexperienced they have no way of salvaging the situation either.
 
 Eventually team members start looking for ways out of the team or the organization.
 
 ==== Not listening to experienced team members
-Following are the situations when a leader does not listen to an experience team member: 
+Following are the situations when a leader does not listen to an experienced team member: 
 
 * Afraid of leading and bringing about the change, do not want to rock the boat
 * Are incapable of visualizing the big picture as they lack the knowledge and experience
@@ -1784,18 +1784,18 @@ It is the leaders role to ensure team members are engaged.  Engagement is brough
 * Ensures that the team is aware of the organizational goals and
 * Has put forth a plan for the team to execute upon
 * Engages with the team to track the progress and make changes as required
-* Ensures that their immediate teams, if they are managing multiple teams, are aware of of each other's goals and deliverables
+* Ensures that their immediate teams, if they are managing multiple teams, are aware of each other's goals and deliverables
 
 === Important qualities of a leader 
 Following are some of the qualities a leader should have: 
 
 * Domain Expert, which means the leader is able to: 
 ** Set vision/goals for the team
-** Provide career advise to team members
+** Provide career advice to team members
 ** Coach and train team members and set them up for success at the current organization and for their future
 ** Roll up the sleeves and work with the team
 ** Provide direction to the team
-** Leverage their past exeprience
+** Leverage their past experience
 * Understand the difference between Managing People vs Leading People
 * Good listener
 * Familiar with Project delivery methodologies
@@ -1822,7 +1822,7 @@ Following are some of the qualities a leader should have:
 	chsh -s /bin/bash <username>
 
 . Shrink partition
-.. Login to your system as root and open a terminal window.  Lets assume the paritition is /dev/xxx/yyy and is currently 40G, and you want to reduce it to 30G
+.. Login to your system as root and open a terminal window.  Lets assume the partition is /dev/xxx/yyy and is currently 40G, and you want to reduce it to 30G
 
 	df -k
 	unmount /dev/xxx/yyy
@@ -1877,7 +1877,7 @@ Some of the strategies and methodologies that a business implements are directly
 . Keep the team connected using Teams Chat and other means as per team norms.
 . Over communicate
 . Lock your computer when you walk away from your computer  (Windows Key + L)
-. Inform you team if you are going to be away from your computer for an extended period
+. Inform your team if you are going to be away from your computer for an extended period
 . Avoid multitasking
 
 *Leader*
@@ -1927,7 +1927,7 @@ It is key that we practise good hygiene when using online services:
 * Use a password manager to store your passwords this avoids the urge to write passwords on paper/yellow sticky notes.
 * No passwords can be same
 * Enable Multifactor Authentication where possible
-* Ensure you are using the latest versins of all software on your computers
+* Ensure you are using the latest versions of all software on your computers
 * When re-cycling or selling your electronic device make sure you factory reset it so that none of your information stays on it.
 * Think before you click on links.
 * Only open emails from people you know
@@ -1935,7 +1935,7 @@ It is key that we practise good hygiene when using online services:
 ** Windows Computers: Latest version of Windows10 and associated patches
 ** Apple Mac Computers: Latest version of Mac OS
 ** Apple iPad: : Latest version of iOS
-** Apple iPhones: Latest versino of iOS
+** Apple iPhones: Latest version of iOS
 ** Apple Watch: Latest version of WatchOS
 ** Android Phones: Latest version of Android OS
 ** Android Tablets: Latest version of the Android OS
@@ -2042,7 +2042,7 @@ It is key that we practise good hygiene when using online services:
 
 . Add FSMO Role to a new computer
 
-	Move-ADDirectoryServerOperationMasterRols - Identity NEW-DC -OperationMasterRole RIDMaster,InfrastrcutureMaster,DomainNamingMaster -Force
+	Move-ADDirectoryServerOperationMasterRoles - Identity NEW-DC -OperationMasterRole RIDMaster,InfrastructureMaster,DomainNamingMaster -Force
 
 . List all accounts where password is not set to expire
 
@@ -2059,7 +2059,7 @@ It is key that we practise good hygiene when using online services:
 
 . Assign VM Network
 
-	Get-VM -Name VMNAME | Get-VMNetworkAdapter | Connect-VMNetworkAdapter -Swtichname 'SWITCHNAME'
+	Get-VM -Name VMNAME | Get-VMNetworkAdapter | Connect-VMNetworkAdapter -SwitchName 'SWITCHNAME'
 
 . Checkpoint a VM
 
@@ -2246,12 +2246,12 @@ image::github3.png[]
 * Click to create repository 
 
 image::github4.png[] 
-* Follow instructions on the page displayed on you local computer which has ssh access to github.
+* Follow instructions on the page displayed on your local computer which has ssh access to github.
 
 === Creating a local folder on your computer
 
 * Change Directory to the root folder where you want the GIT repository to be stored
-* Clone the respository
+* Clone the repository
 
 	git clone <repository URL from git page>
 
@@ -2259,7 +2259,7 @@ image::github4.png[]
 After you have changed your github.com user name, you will have to relink all your local github repositories to the github on the web.  Here are the steps:
 
 . Open GitCMD or GitBASH
-. Change directory to the repository where you have cloned the respository from the web
+. Change directory to the repository where you have cloned the repository from the web
 . Check where does this repository points:
 
 	git remote -v
@@ -2307,7 +2307,7 @@ Below are the free reference before registration of OSCP
 > https://lnkd.in/f2-wBQJ
 > https://lnkd.in/fkFNATW
 
-Below are the reference for Buffer overflow and exploit developmet for OSCP
+Below are the reference for Buffer overflow and exploit development for OSCP
 > https://lnkd.in/fmmU_Uz
 > https://lnkd.in/fZDh9Vd
 
@@ -2376,12 +2376,12 @@ http://tiny.cc/b6Rg (link dead: HTTP 404)
 
 == Terms Used
 [horizontal]
-ATT&CK:: Adversatial Tactics Techniques & Common Knowledge
+ATT&CK:: Adversarial Tactics Techniques & Common Knowledge
 APT:: Advanced Persistent Threat
 CTF:: Capture The Flag
 CTI:: Cyber Threat Intelligence
 EDR:: Endpoint Detection and Response
-ICS:: Industrial Conrol Systems
+ICS:: Industrial Control Systems
 IOC:: Indicators of Compromise
 LLMNR:: Link Local Multicast Name Resolution
 Med-jacking:: is a new kind of cybersecurity threat to health care systems. Medjacking involves hacking into medical devices using backdoors to access software on the device.
@@ -2389,12 +2389,12 @@ mDNS:: Multicast Domain Name System
 MDR:: Managed Detection and Response
 MSSP:: Managed Security Services Provider
 OCG:: Organized Criminal groups
-OSINT:: Open Source Inteligence Tools: Gathering odata from open source or readily and freely available sources
-PLC:: Programmagle Logic controller
+OSINT:: Open Source Intelligence Tools: Gathering data from open source or readily and freely available sources
+PLC:: Programmable Logic Controller
 SIGINT:: Signals Intelligence is the act of gathering information in transit by interception.
 Smishing:: Phishing through SMS
 TTP:: Techniques, Tactics, Procedures
-UEBA:: User Entity Behaviorial Analytics
+UEBA:: User Entity Behavioral Analytics
 Vishing:: Phishing through voice calls
 WPAD:: Web Proxy Auto Discovery Protocol
 

@@ -71,7 +71,7 @@ Blockchain is an implementation of a DL,  and in my opinion, the key ingredients
 Some blockchain implementations include 1,2, and 3, but depending on what the consensus algorithm has implemented as in 4 above, 5 may or may not even exist.
 As more features get added to the DL platforms, they become more complex, and so does the security.
 
-For instance Ethereum uses a scripting engine to translate smart contracts written in Solidity, Ethereum Virtual Machine has been developed by a group of developers but a thorough code review has not be done on it.
+For instance Ethereum uses a scripting engine to translate smart contracts written in Solidity, Ethereum Virtual Machine has been developed by a group of developers but a thorough code review has not been done on it.
 
 <<<
 == Deployment Models
@@ -112,13 +112,13 @@ No matter what the source of income is, if you spend it via:
 * Non electronic means, only the party providing the funds knows who they provided the funds to, where it was spent they have no idea. An individuals privacy is well protected.
 
 === De-centralized
-In a decentralized model, there is no cental body, users interact with each other via direct connections.  No central entity is able to control their actions or data
+In a decentralized model, there is no central body, users interact with each other via direct connections.  No central entity is able to control their actions or data
 
 === Hybrid
 
 <<<
 == Consensus Protocols
-Following are the predominant consensus protocols that are use by the distributed ledger implementations.
+Following are the predominant consensus protocols that are used by the distributed ledger implementations.
 
 .. *Proof of Work* uses computational power to validate new blocks of data.  To participate in this scheme, participants are required to collate transactions within a single block and then apply a hash function with the use of some additional metadata.  
 
@@ -131,17 +131,17 @@ This consensus method is extremely energy efficient compared to Proof of Work an
 
 <<<
 == Adhoc Notes
-* Network (and cloud) security has changed signifivantly
+* Network (and cloud) security has changed significantly
 ** Our network protection controls have to advance and improve to keep up with attacks
 * An additional level of application controls is needed that includes:
-** Trust analysis and realtionships
-** Application behaviour anlysis
+** Trust analysis and relationships
+** Application behaviour analysis
 ** Dynamic policy for prevention/detection
 
-*Micro-segmentation* is a model of defining network isolation polcies that alllows oranizaiont sto segment and control workloads based on applicaiton provilres and workload attributes
+*Micro-segmentation* is a model of defining network isolation policies that allows organization to segment and control workloads based on application providers and workload attributes
 ** The focus is on making network security more granular and controllable
-** also a shift toward internal network focus, versus "the perimieter"
-** Each asset has a permeter, and a software-defined perimeter policy that is attached to it and evaluated during interactions with other systems
+** also a shift toward internal network focus, versus "the perimeter"
+** Each asset has a perimeter, and a software-defined perimeter policy that is attached to it and evaluated during interactions with other systems
 
 <<<
 == Terms Used

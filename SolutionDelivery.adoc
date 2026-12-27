@@ -11,7 +11,7 @@ v1.23.04.16.01
 :docinfo1:
 :docinfo2:
 :description: This document covers all aspects of solution delivery 
-:keywords: project management, soluton delivery
+:keywords: project management, solution delivery
 :imagesdir: images
 :stylesheet:
 :homepage: https://www.secunoid.com
@@ -44,7 +44,7 @@ Reasons for having a PMO:
 There are key roles every project needs, and PMO has to ensure that those roles exist in the organization.
 
 === Organizational Structure
-Following organizational structures have been put togther for illustrative purposes, and can be modified as long as the segegration of duty and deliverables are maintained.
+Following organizational structures have been put together for illustrative purposes, and can be modified as long as the segregation of duty and deliverables are maintained.
 
 ==== Centralized
 
@@ -61,9 +61,9 @@ This section identifies roles that are key for successful project delivery and o
 
 * Sits in the business hierarchy
 * Translates business requirements into how the product will operate within the organization
-* Product creation, operationalization, and ongoing evolutionevolution
+* Product creation, operationalization, and ongoing evolution
 * Maintains the product lifecycle
-* Understands roles of everty department in the organization as it pertains to operating and maintaining the product
+* Understands roles of every department in the organization as it pertains to operating and maintaining the product
 * Ultimate decision maker on behalf of the business
 
 ==== Business Analyst
@@ -72,8 +72,8 @@ This section identifies roles that are key for successful project delivery and o
 
 * Consult with management, staff and customers on how work is done in an organization
 * Design solutions to improve organizational efficiency and productivity
-* Write functional requiremnets using models and diagrams
-* Communicate with internal colleagues to understand the needs of departments and the ogranization as a whole
+* Write functional requirements using models and diagrams
+* Communicate with internal colleagues to understand the needs of departments and the organization as a whole
 * Work with external stakeholders to understand and investigate feedback into the service/function/product provided
 * Use data modeling practises to analyse findings and create suggestions for strategic and operational improvements and changes
 * Product end to end process maps to for the entire lifecycle of the product
@@ -95,7 +95,7 @@ This section identifies roles that are key for successful project delivery and o
 
 ==== Security Architect
 
-* Ensure Information Security Policy is being adered to
+* Ensure Information Security Policy is being adhered to
 * Privacy Impact Assessment (PIA) is completed
 * Data Classification is completed 
 * Information protection mechanisms are considered in the design
@@ -114,10 +114,10 @@ There can be multiple Infra Architects such as Server, Network, Storage.
 * Infrastructure Resiliency Planning, Designing, and Implementation
 
 === Tools
-Following tools & technology are may be required to establish a successful project delivey pipeline
+Following tools & technology are may be required to establish a successful project delivery pipeline
 
 * Project Management
-* Requirements mangement & tracabillity tools such as: 
+* Requirements management & traceability tools such as: 
 ** Azure Dev Ops
 ** JIRA
 * Business Process Model & Notation (BPMN) Tools, such as:
@@ -150,7 +150,7 @@ include::includes/DeliverablesMatrix.csv[]
 image::DeliverablesMatrix.png[]
 
 === Project Governance
-To ensure the project meets is deliverables, timelines, and budget, it has to have checkpoints at different intervals to ensure all the stakeholders are on the same page.  The sub-sections below will outline "suggested" checkpoints for you to consider.
+To ensure the project meets its deliverables, timelines, and budget, it has to have checkpoints at different intervals to ensure all the stakeholders are on the same page.  The sub-sections below will outline "suggested" checkpoints for you to consider.
 
 image::ProjectGovernance.png[]
 
@@ -173,7 +173,7 @@ A technical review board should be established that conducts the review of the s
 * Compliance  
  
 ===== Financial Review
-Financial Reivew is ususally conducted by the Finance to who is providing funding to the project.  Funding is released at specific deliverable milestones.  Most organizations align these reviews to the Technical Reviews whereby after the technical reivew is compelte, i.e. the criteria for that specific gate has been met then the project is cleared to request funding for the next Gate of the project.  The Finance team can review following criteria:
+Financial Review is usually conducted by the Finance to who is providing funding to the project.  Funding is released at specific deliverable milestones.  Most organizations align these reviews to the Technical Reviews whereby after the technical review is complete, i.e. the criteria for that specific gate has been met then the project is cleared to request funding for the next Gate of the project.  The Finance team can review following criteria:
 
 * Estimates vs Actuals
 * Capital Burn Rate
@@ -183,10 +183,10 @@ Financial Reivew is ususally conducted by the Finance to who is providing fundin
 Also called Steerco meetings are held with project sponsors and key stakeholders at senior level where identified project risks are discussed and their treatment discussed.
 
 ==== Internal Team Meetings
-These meetings are held with technical and business stakeholders in the organizatino, who are responsible for delivering work packages.  These meetings are usually held weekly to ensure project deliverables, timelines, and budget are tracked and project risks identified.  These risks are then shared with the steerco for further decisioning.
+These meetings are held with technical and business stakeholders in the organization, who are responsible for delivering work packages.  These meetings are usually held weekly to ensure project deliverables, timelines, and budget are tracked and project risks identified.  These risks are then shared with the steerco for further decisioning.
 
 ==== Weekly Internal/External Team Meetings
-These meetings are held with external entities who are part of the project delivery, select techincal and business lead should attend this meeting to land on overall solution deliverables.  Depending on the complexity of the project, they can be held weekly or as required by the internal project teams.
+These meetings are held with external entities who are part of the project delivery, select technical and business lead should attend this meeting to land on overall solution deliverables.  Depending on the complexity of the project, they can be held weekly or as required by the internal project teams.
 
 
 === Implementation Plan

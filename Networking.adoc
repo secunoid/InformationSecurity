@@ -27,7 +27,7 @@ This document covers Networking technologies.  With the introduction of the clou
 
 . Resilient
 .. Security
-.. Availabilily
+.. Availability
 . Agile
 .. Expandable
 
