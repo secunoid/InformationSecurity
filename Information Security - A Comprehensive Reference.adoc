@@ -17,6 +17,15 @@ v1.24.05.12.013
 :homepage: https://www.secunoid.com
 '''
 
+[NOTE]
+.Document currency
+====
+The core material in this document reflects the standards and frameworks as they stood around 2018.
+On 2026-12-27 the GDPR, CCPA, password strength, logical/physical security, CVSS, NVD severity rating, NIST CSF,
+OWASP Top 10, Windows web-server hardening, NIST RMF, threat hunting, TAXII and SOC 2 / ISO 27001 sections were
+corrected against current sources. Other chapters have not yet been re-based and should be checked before use.
+====
+
 
 <<<
 == Author
@@ -63,11 +72,11 @@ The foundation of information security is based on three pillars also known as t
 . Availability
 
 === Why is the triad important?
-What is the the topic of discussion, *Information Security* , there two key words here *information* and *security*, viz a viz securing information.
+What is the topic of discussion, *Information Security* , there two key words here *information* and *security*, viz a viz securing information.
 
 You have to condition yourself to always think about what protecting,  the *information*.  Once you get this concept the rest is easy.
 
-Then think of how does this information move in the environment.  Information of any type goes through follwoing lifecycle stages, also knows as CRUD:
+Then think of how does this information move in the environment.  Information of any type goes through following lifecycle stages, also knows as CRUD:
 
 . Create
 . Read
@@ -84,11 +93,11 @@ NIST defines "Confidentiality" as Preserving authorized restrictions on informat
 NIST defines "Integrity" as Guarding against improper information modification or destruction, and includes ensuring information non-repudiation and authenticity.
 
 ==== Availability
-NIST devines "Availability" as Ensuring timely and reliable access to and use of information.
+NIST defines "Availability" as Ensuring timely and reliable access to and use of information.
 
 
 <<<
-== Due Care & Due Deligence
+== Due Care & Due Diligence
 Understanding the nuances between **“due care”** and **“due diligence”** is essential for effective risk management, especially in the complex domain of **cybersecurity**. While both terms are pivotal in establishing a robust security posture for risk mitigation, they differ significantly in their application and focus.
 
 . **Due Care**:
@@ -113,7 +122,7 @@ In summary, both concepts are not only crucial in everyday risk management but b
 
 *Sources*
 
-. Due Care vs Due Diligence: What Is the Difference?. https://reciprocity.com/blog/due-care-vs-due-diligence-what-is-the-difference/.
+. Due Care vs Due Diligence: What Is the Difference?. https://www.zengrc.com/blog/due-care-vs-due-diligence-what-is-the-difference/.
 . What's the Difference? Due Diligence vs Due Care in Cybersecurity .... https://cyberinsight.co/what-is-due-diligence-vs-due-care-in-cyber-security/.
 . Cybersecurity – Due Diligence and Due Care. What are they?. https://northstarr-ltd.com/cybersecurity-due-diligence-and-due-care-what-are-they/.
 . An Overview of Due Diligence and Due Care in Cyber Security. https://library.mosse-institute.com/articles/2022/07/an-overview-of-due-diligence-and-due-care-in-cyber-security/an-overview-of-due-diligence-and-due-care-in-cyber-security.html.
@@ -136,12 +145,12 @@ Governments across the world are responding to the global cyber security crisis 
 === GDPR
 The European Union, in particular, has been a leader in this field. One of its pioneering efforts is the General Data Protection Regulations (GDPR) what was passed in 2016 and went into effect in Spring 2018. It impacts all companies that do business with European customers, regardless of where the company is located.
 
-The GDPR requires that companies receive consent from consumers before processing data, collect and store data anonymously, and notify customers when their information has potentially been breached. It also requires large businesses to appoint a data privacy protection officer to oversee implementation of the regulations.
+The GDPR requires that companies have a lawful basis for processing personal data - consent is only one of six lawful bases (the others are contract, legal obligation, vital interests, public task and legitimate interests). It requires data minimisation (pseudonymisation is a recognised safeguard; genuinely anonymous data falls outside the GDPR), notification of a personal-data breach to the supervisory authority within 72 hours of becoming aware of it where required (and to affected individuals where the risk is high), and the appointment of a Data Protection Officer where the Article 37 triggers apply (for example public authorities, or large-scale systematic monitoring or special-category processing).
 
 === CCPA
-Furthermore, while the U.S. federal government has yet to create a set of strong data privacy protections, several states have drawn up their legislation, including Hawaii, Massachusetts, Maryland, Mississippi, New Mexico, and Washington.
+While the U.S. federal government has not enacted a comprehensive federal privacy statute, a growing number of states have passed comprehensive consumer-privacy laws (roughly twenty as of 2026), including California, Virginia, Colorado, Connecticut, Texas, Oregon and Maryland.
 
-However, the most important of these regulations come from California, the largest state in the country by population with nearly 40 million residents. The California Consumer Privacy Act (CCPA) goes into effect on January 1, 2020, and governs the way companies must store and secure data.
+The most significant of these is California's. The California Consumer Privacy Act (CCPA), in force since 1 January 2020 and amended by the California Privacy Rights Act (CPRA) with effect from 1 January 2023, is a consumer-privacy law: it does not prescribe how companies must store and secure data. Its only security hook is a private right of action (Cal. Civ. Code 1798.150) where a breach results from a business's failure to maintain reasonable security.
 
 CCPA allows consumers to demand crucial information about their personal data held by corporations.
 
@@ -178,19 +187,15 @@ located?
 
 
 === Password Strength
-Brute force password cracking - the importance of using a long password with a mix of uppercase, lowercase and special characters.
+Password strength comes mostly from length and unpredictability, not from forced character composition.
 
-Assuming an attacker has a reasonably fast connection and PC, the table is an estimate of the amount of time it would take to generate every possible combination of passwords for a given number of characters. After generating the list it's just a matter of time before the computer runs through all the possibilities – or gets shut down trying.
+NIST SP 800-63B (Digital Identity Guidelines) recommends against requiring a mix of uppercase, lowercase, digits and special characters: users respond with predictable patterns, so composition rules buy little and cost usability. What it does require is a minimum length - 15 characters for a password used as a single factor (8 when combined with a multi-factor authenticator) in SP 800-63B-4 - and screening new passwords against a blocklist of breached and commonly used passwords.
 
-Pay particular attention to the difference between using only lowercase characters and using all possible characters (uppercase, lowercase, and special characters – like @#$%^&*). Adding just one capital letter and one asterisk would change the processing time for an 8 character password from 2.4 days to 2.1 centuries.
-
-via Dan Williams (https://www.linkedin.com/in/ACoAAACDV6ABaDOtrduFQ5p-c5qgSka1HHTseAY/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BxdsE5HnqTDulyw2QOn9mCw%3D%3D)
-
-image::PasswordLengthComplexityCrackingTime.jpg[]
+Older cracking-time tables (from the pre-GPU era) vastly overstated the time to exhaust an 8-character password: modern GPU and cloud cracking covers that space in hours, not centuries. That is why length (a passphrase) beats composition.
 
 <<<
-== Logical Security
-Logical controls are about physical aspects of the information protection.  The computer system is housed in a building in a particular area.  Depending on the sensitivity of the information various mechanisms are put in place like:
+== Physical Security
+Physical controls protect the facility and the equipment that holds the information.  The computer system is housed in a building in a particular area.  Depending on the sensitivity of the information various mechanisms are put in place like:
 
 * Fenced building perimeter
 * Gates at the entry and exit points
@@ -204,6 +209,8 @@ Now working through the layers just like peeling an onion. You have gone through
 * The computer room can be split into zones depending on the sensitivity of the information
 * Access to these zones can be gated and guarded
 * Assets within these zone would be placed in cabinets that are again secured via lock and key
+
+Logical controls (also called technical controls) are the protections enforced by software or electronics: authentication, access-control lists and permissions, encryption, firewall/network rules and logging.  They are covered from the Technical Security section onward.
 
 <<<
 == Technical Security
@@ -276,7 +283,7 @@ image::InformationSecurityProgram.png[]
 Before any solution is implemented, a security policy must be created to ensure all the industry, regulatory,  and other compliance requirements are documented.  This document will provide the security requirements to ensure the deployment is secure. All the requirements should be very high level without delving into implementation details.
 
 === Security Metrics
-To ensure the success of a information security program, following metrics should be tracked over at least a year.
+To ensure the success of an information security program, following metrics should be tracked over at least a year.
 
 Most Important ones at the top
 
@@ -321,86 +328,25 @@ Standards are mandatory requirements that must be adhered to. Some of the standa
 
 ==== Windows Web Server Hardening
 
-*Services*
+Baseline a web server against a current, versioned benchmark for the operating system in use: the Microsoft Security Baselines (Security Compliance Toolkit) or the CIS Microsoft Windows Server Benchmark for the deployed OS version. A current baseline at minimum:
 
-* Unnecessary Windows services are disabled.
-* Services are running with least-privileged accounts.
-* FTP, SMTP, and NNTP services are disabled if they are not required.
-* Telnet service is disabled.
+* Disables TLS 1.0 and 1.1; only TLS 1.2 or later is enabled
+* Disables SMBv1 and unsigned SMB traffic
+* Runs each application under its own application-pool identity (IIS AppPool\<name>) with no anonymous write access to web content
+* Disables unused services and features (FTP, SMTP, NNTP, Telnet, WebDAV if unused)
+* Disables the Guest account, removes unused accounts, restricts remote logon rights and enforces account and password policy
+* Places the web root and log directories on NTFS volumes outside the system volume
+* Audits failed logons, enables IIS logging (W3C Extended format) and archives and analyses the logs
+* Keeps server certificates valid, in date and issued for their intended purpose
 
-*Protocols*
+The Windows Server 2003 / IIS 6-era checklist formerly reproduced here (its account, metabase, Everyone-group, administrative-share, SMS/MOM and "SSL" items) no longer applies: IIS 7 and later replaced the metabase with applicationHost.config and per-application-pool identities, the legacy LM hash setting is default since Windows Vista, and SSL has been superseded by TLS.
 
-* WebDAV is disabled if not used by the application OR it is secured if it is required.
-* TCP/IP stack is hardened
-* NetBIOS and SMB are disabled (closes ports 137, 138, 139, and 445).
-
-*Accounts*
-
-* Unused accounts are removed from the server.
-* Guest account is disabled.
-* IUSR_MACHINE account is disabled if it is not used by the application.
-* If your applications require anonymous access, a custom least-privileged anonymous account is created.
-* The anonymous account does not have write access to Web content directories and cannot execute command-line tools.
-Strong account and password policies are enforced for the server.
-* Remote logons are restricted. (The “Access this computer from the network” user-right is removed from the Everyone group.)
-* Accounts are not shared among administrators.
-* Null sessions (anonymous logons) are disabled.
-* Approval is required for account delegation.
-* Users and administrators do not share accounts.
-* No more than two accounts exist in the Administrators group.
-* Administrators are required to log on locally OR the remote administration solution is secure.
-
-*Files and Directories*
-
-* Files and directories are contained on NTFS volumes
-Web site content is located on a non-system NTFS volume.
-* Log files are located on a non-system NTFS volume and not on the same volume where the Web site content resides.
-* The Everyone group is restricted (no access to \WINNT\system32 or Web directories).
-* Web site root directory has denied write ACE for anonymous Internet accounts.
-* Content directories have deny write ACE for anonymous Internet accounts.
-* Remote  administration application is removed
-* Resource kit tools, utilities, and SDKs are removed.
-* Sample applications are removed
-
-*Shares*
-
-* All unnecessary shares are removed (including default administration shares).
-* Access to required shares is restricted (the Everyone group does not have access).
-* Administrative shares (C$ and Admin$) are removed if they are not required (Microsoft Management Server (SMS) and Microsoft Operations Manager (MOM) require these shares).
-
-*Ports*
-
-* Internet-facing interfaces are restricted to port 80 (and 443 if SSL is used)
-* Intranet traffic is encrypted (for example, with SSL) or restricted if you do not have a secure data center infrastructure.
-
-*Registry*
-
-* Remote registry access is restricted.
-* SAM is secured (HKLM\System\CurrentControlSet\Control\LSA\NoLMHash).
-
-*Auditing and Logging*
-
-* Failed logon attempts are audited.
-* IIS log files are relocated and secured.
-* Log files are configured with an appropriate size depending on the application security requirement.
-* Log files are regularly archived and analyzed.
-* Access to the Metabase.bin file is audited.
-* IIS is configured for W3C Extended log file format auditing.
-
-*Server Certificates*
-
-* Ensure certificate date ranges are valid.
-* Only use certificates for their intended purpose (For example, the server certificate is not used for e-mail).
-* Ensure the certificate’s public key is valid, all the way to a trusted root authority.
-* Confirm that the certificate has not been revoked.
-
-<<<
 === Security Guidelines
 
 === Security Strategy
 
 === Security Roadmap
-Roadmap is the *how* the security strategy will be implemented.  The roadmap would become the Cyber Security Program which will contain multiple projrects over multiple years to realize the *security strategy*
+Roadmap is the *how* the security strategy will be implemented.  The roadmap would become the Cyber Security Program which will contain multiple projects over multiple years to realize the *security strategy*
 
 === Security Architecture
 
@@ -418,7 +364,7 @@ Remember, security architecture is not a one-size-fits-all solution; it adapts t
 
 *Sources*
 
-. What is Security Architecture? - Definition from Techopedia. https://www.techopedia.com/definition/72/security-architecture.
+. What is Security Architecture? - Definition from Techopedia. https://www.techopedia.com/definition/72/security-architecture (link dead: HTTP 404, page removed by Techopedia).
 . What Is Security Architecture? - Palo Alto Networks. https://www.paloaltonetworks.com/cyberpedia/what-is-security-architecture.
 . Security Architecture: What it is, Benefits and Frameworks. https://www.threatintelligence.com/blog/security-architecture.
 . security architecture - Glossary | CSRC. https://csrc.nist.gov/glossary/term/security_architecture.
@@ -448,9 +394,9 @@ In summary, network architecture ensures efficient connectivity, security, and a
 
 *Sources*
 
-. What Is Network Architecture? - Cisco. https://www.cisco.com/c/en/us/solutions/enterprise-networks/what-is-network-architecture.html.
+. What Is Network Architecture? - Cisco. https://www.cisco.com/site/us/en/learn/topics/networking/what-is-network-architecture.html.
 . Network architecture - Wikipedia. https://en.wikipedia.org/wiki/Network_architecture.
-. What is Network Architecture? - Definition from Techopedia. https://www.techopedia.com/definition/8549/network-architecture.
+. What is Network Architecture? - Definition from Techopedia. https://www.techopedia.com/definition/8549/network-architecture (link dead: HTTP 404, page removed by Techopedia).
 
 ==== Application Architecture
 
@@ -518,7 +464,7 @@ In summary, system architecture is a critical aspect of designing robust, effici
 
 Source: Conversation with Bing, 5/12/2024
 . Systems architecture - Wikipedia. https://en.wikipedia.org/wiki/Systems_architecture.
-. System Architecture Definition - SEBoK. https://sebokwiki.org/wiki/System_Architecture_Definition.
+. System Architecture Definition - SEBoK. https://sebokwiki.org/wiki/System_Architecture_Design_Definition.
 . What is Systems Architecture? - reqi.io. https://reqi.io/articles/what-is-systems-architecture.
 . System Architecture - Detailed Explanation - InterviewBit. https://www.interviewbit.com/blog/system-architecture/.
 
@@ -530,7 +476,7 @@ https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-arch
 
 https://github.com/aws-samples/aws-security-reference-architecture-examples[AWS Security Reference Architecture Examples Github Repository]
 
-image::AWSSRA.png[title="AWS Security Reference Architecure]
+image::AWSSRA.png[title="AWS Security Reference Architecture]
 
 ====== AWS Security Services
 
@@ -575,7 +521,7 @@ Remember that incident response is a continuous process. Regularly test and upda
 *Sources*
 
 . A Strategic Response to Cyber Incidents in Health Care: Becoming Prepared and Resilient. https://www.beckershospitalreview.com/cybersecurity/a-strategic-response-to-cyber-incidents-in-health-care-becoming-prepared-and-resilient.html.
-. What is Incident Response? | IBM. https://www.ibm.com/topics/incident-response.
+. What is Incident Response? | IBM. https://www.ibm.com/think/topics/incident-response.
 . What is incident response? – CyberProof. https://www.cyberproof.com/cyber-101/incident-response/.
 . ITS Holding a Free Online Webinar on Incident Response. https://news.marketersmedia.com/its-holding-a-free-online-webinar-on-incident-response/89128847.
 . Armor Unveils a Disruptive Approach to Managed Detection and Response. https://finance.yahoo.com/news/armor-unveils-disruptive-approach-managed-150000081.html.
@@ -590,7 +536,7 @@ Cryptographic Blinding
 <<<
 == Digital Identity
 
-Digital Identity is a bridge that connects the physical and the digital world.  You can call them Personna's in a digital world.
+Digital Identity is a bridge that connects the physical and the digital world.  You can call them Personas in a digital world.
 
 Cost of financial intermediation is been going up due to regulation.
 
@@ -646,12 +592,12 @@ Microsoft Application Inspector is a software source code analysis tool that hel
 
 Application Inspector is different from traditional static analysis tools in that it doesn't attempt to identify "good" or "bad" patterns; it simply reports what it finds against a set of over 400 rule patterns for feature detection including features that impact security such as the use of cryptography and more. This can be extremely helpful in reducing the time needed to determine what Open Source or other components do by examining the source directly rather than trusting to limited documentation or recommendations.
 
-The tool supports scanning various programming languages including C, C++, C#, Java, JavaScript, HTML, Python, Objective-C, Go, Ruby, PowerShell and more and can scan projects with mixed langauge files. It also includes HTML, JSON and text output formats
+The tool supports scanning various programming languages including C, C++, C#, Java, JavaScript, HTML, Python, Objective-C, Go, Ruby, PowerShell and more and can scan projects with mixed language files. It also includes HTML, JSON and text output formats
 Link: https://github.com/microsoft/ApplicationInspector
 
 ==== PEpper
 An open source tool to perform malware static analysis on Portable Executable
-Link: https://github.com/Th3Hurrican3/PEpper
+Link: https://github.com/0x0be/PEpper
 
 
 === Key & Secrets Management
@@ -688,7 +634,7 @@ Policy considerations
 . Are templates required/enforced?
 . How is IaC testing and protection incorporated?
 . Who reviews/approves?
-. Inspecting E-W and N-S traffict/from containers, clusters, and pods
+. Inspecting E-W and N-S traffic/from containers, clusters, and pods
 . Separation of duties?
 . Common controls
 
@@ -714,7 +660,7 @@ A container environment consists of components that increase your attack surface
 .. Monitor network payloads
 .. Monitor the host
 . Orchestration Platforms: manage container lifecycle (Kubernetes, Docker, OCP)
-.. Set limits on provileged users
+.. Set limits on privileged users
 .. Set limits on amounts of privilege you provide
 .. Host running the orchestration platform
 . Host OS that manages the Docker Daemon and Docker Client
@@ -726,7 +672,7 @@ A container environment consists of components that increase your attack surface
 DockerBench tests containers
 OpenSCAP
 aqua
-synk
+Snyk
 sysdig
 
 === Container Monitoring
@@ -738,14 +684,14 @@ Cilium
 === Kubernetes
 How do I run my workloads securely in Kubernetes to:
 
-. Code frum untrusted registries
+. Code from untrusted registries
 . Vulnerabilities in tools of OS or code libraries
 . Bloated Base Images
 
 Prevent it by:
 
 . Use approved lean images
-. Create list of trusted registires
+. Create list of trusted registries
 . Image Scanning
 . Do not run containers with root
 . Avoid running privileged pods
@@ -755,7 +701,7 @@ Prevent it by:
 . Secure Communication between pods
 .. Network Policies
 .. Firewalls for Pods
-.. Namespaces, keep resources and teams seperate from each other
+.. Namespaces, keep resources and teams separate from each other
 .. Service Mesh, takes the logic of communication between services from app code to network layer
 ... mTLS
 ... Communication Rules
@@ -772,7 +718,7 @@ Prevent it by:
 ... Certificates in Kubernetes
 ... Client certificates for human users
 ... Service Accounts for non-human users
-. Securing Access t K8s cluster
+. Securing Access to K8s cluster
 .. Do not use NodePort
 .. LoadBalancer is better
 .. Ingress - even better
@@ -803,17 +749,17 @@ Taxonomy is important as it ensures industry standard terms are used when talkin
 image::TypesOfAttacks.jpg[]
 
 ===== Social Engineering Attacks
-* *Phishing* The perpatrator send an email or text to the target, seeking valuable information
+* *Phishing* The perpetrator sends an email or text to the target, seeking valuable information
 
-* *Vishing* The perpatrator makes a fradulent phone calls to the target, seeking valuable information
+* *Vishing* The perpetrator makes fraudulent phone calls to the target, seeking valuable information
 
-* *Baiting* Baiting attacks use a false promise to pique a victims's curiosity.  They lure users into a trap that steals their personal information.
+* *Baiting* Baiting attacks use a false promise to pique a victim's curiosity.  They lure users into a trap that steals their personal information.
 
-* *Quid pro quo* The perpatratpr makes random calls to a company's employees offering a service or a benefit in exchange for information or access
+* *Quid pro quo* The perpetrator makes random calls to a company's employees offering a service or a benefit in exchange for information or access
 
-* *Pretexting* It is often initiated by a perpatrator pretending to need sensitive information from a victim so as to perform a critical task.  The success rate of this attack heavily depends on the attackers ability to build trust.
+* *Pretexting* It is often initiated by a perpetrator pretending to need sensitive information from a victim so as to perform a critical task.  The success rate of this attack heavily depends on the attackers ability to build trust.
 
-* *Watering Hole* The perpetrator injects malicious code into the web pages that the targets visit.  Once a victim visits the page on the compromised website, a backdoor Trojan is installed on thier computer.
+* *Watering Hole* The perpetrator injects malicious code into the web pages that the targets visit.  Once a victim visits the page on the compromised website, a backdoor Trojan is installed on their computer.
 
 ==== Malware
 A malware is any piece of software that was written with the intent of damaging devices, stealing data, and generally causing a mess. Viruses, Trojans, spyware, and ransomware are among the different kinds of malware.
@@ -867,7 +813,7 @@ Penetration testing involves following steps:
 . Produce a report that identifies vulnerabilities, which ones were exploited, what was the outcome of exploitation and suggest high level remediation steps.
 
 There are three approaches to Penetration Tests:
-. Black Box: No knowledge of th infrastructure.
+. Black Box: No knowledge of the infrastructure.
 . White Box: Full knowledge of the infrastructure.
 . Grey Box: Some knowledge of the infrastructure.
 
@@ -879,7 +825,7 @@ Penetration Tests can include following scopes:
 . Cloud
 . Social
 
-I have created a seperate document listing some of the https://github.com/secunoid/InformationSecurity/blob/master/PenetrationTestingTools.adoc[Penetration Testing Tools] that we have used.
+I have created a separate document listing some of the https://github.com/secunoid/InformationSecurity/blob/master/PenetrationTestingTools.adoc[Penetration Testing Tools] that we have used.
 
 ==== Pentest Program
 Establish a Pentest Program to ensure full coverage of assets and identify the depth of coverage needed for each asset.
@@ -929,7 +875,7 @@ Blue team assessment is usually a test of the teams' ability to identify and def
 
 ==== Purple Team
 * Collaborative Security
-* Reand & Blue Teams Function Together
+* Red & Blue Teams Function Together
 * Cooperate to improve/test detection
 * Vulnerability Scanning & Pen Testing
 
@@ -1005,8 +951,8 @@ In summary, MITRE ATT&CK empowers organizations to better understand and defend 
 *Sources*
 
 . MITRE ATT&CK®. https://attack.mitre.org/.
-. What Is MITRE ATT&CK - Definition | VMware Glossary. https://www.vmware.com/topics/glossary/content/mitre-attack.html.
-. What is the MITRE ATT&CK Framework? | IBM. https://www.ibm.com/topics/mitre-attack.
+. What Is MITRE ATT&CK - Definition | VMware Glossary. https://www.broadcom.com/topics/mitre-attack.
+. What is the MITRE ATT&CK Framework? | IBM. https://www.ibm.com/think/topics/mitre-attack.
 . What Is the MITRE ATT&CK Framework? | Get the 101 Guide | Trellix. https://www.trellix.com/security-awareness/cybersecurity/what-is-mitre-attack-framework/.
 
 ===== Relationship between Tactics & Techniques
@@ -1039,7 +985,7 @@ In summary, MITRE ATT&CK goes beyond describing attack stages; it models specifi
 
 *Sources*
 . What is the MITRE ATT&CK Framework? - An Easy Guide - SentinelOne. https://www.sentinelone.com/cybersecurity-101/mitre-attack-framework/.
-. What is the MITRE ATT&CK Framework? | IBM. https://www.ibm.com/topics/mitre-attack.
+. What is the MITRE ATT&CK Framework? | IBM. https://www.ibm.com/think/topics/mitre-attack.
 . FAQ | MITRE ATT&CK®. https://attack.mitre.org/resources/faq/.
 
 ==== Threat Scoring and Databases
@@ -1047,21 +993,24 @@ In summary, MITRE ATT&CK goes beyond describing attack stages; it models specifi
 ===== CVSS
 CVSS stands for Common Vulnerability Scoring System, which provides a score to indicate the severity of the CVE vulnerabilities.
 
-Assignment of a CVSS score is based on:
+A CVSS score is computed from three metric groups:
 
-* The primary impact on the confidentiality, integrity, and availability of the protected system/resources
-* The derivative impact on loss of life and/or properties
-* The percentage of the impacted area within the total environment
-* How easy it is to exploit the vulnerability
-* How easy it is to remediate the vulnerability
-* How confident the testing team is about the existence of the vulnerability
+* *Base* - Attack Vector, Attack Complexity, Privileges Required, User Interaction, Scope, and the impact on Confidentiality, Integrity and Availability
+* *Temporal* - properties that change over time, such as exploit code maturity, remediation level and report confidence
+* *Environmental* - characteristics of the specific deployed environment (for example modified base metrics and security requirements)
+
+CVSS expresses technical *severity*, not risk: it does not measure impact on life or property, the percentage of the environment affected, or the testing team's confidence that the vulnerability exists. A risk rating combines CVSS severity with the value of the affected asset. The current specifications are CVSS v3.1 and v4.0.
 
 ===== NVD
-National Vulnerability Database (NVD) is the U.S. government repository of standards based vulnerability management data. NVD also provides severity rankings of "Low," "Medium," and "High" in addition to the numeric CVSS scores. These qualitative rankings are simply mapped from the numeric CVSS scores:
+National Vulnerability Database (NVD) is the U.S. government repository of standards based vulnerability management data. NVD also provides qualitative severity ratings in addition to the numeric CVSS scores. For CVSS v3.x and v4.0 the ratings are:
 
-* Vulnerabilities are labeled "Low" severity if they have a CVSS base score of 0.0-3.9.
-* Vulnerabilities will be labeled "Medium" severity if they have a base CVSS score of 4.0-6.9.
-* Vulnerabilities will be labeled "High" severity if they have a CVSS base score of 7.0-10.0
+* None - 0.0
+* Low - 0.1-3.9
+* Medium - 4.0-6.9
+* High - 7.0-8.9
+* Critical - 9.0-10.0
+
+The older three-band Low / Medium / High scale applies only to legacy CVSS v2 scores.
 
 ==== STRIDE
 STRIDE is a model of threats developed by Praerit Garg and Loren Kohnfelder at Microsoft[1] for identifying computer security threats.[2] It provides a mnemonic for security threats in six categories.[3]
@@ -1084,7 +1033,7 @@ DREAD methodology is used to rate, compare and prioritize the severity of risk p
 * **A**ffected Users
 * **D**iscoverability
 
-DREAD Risk = (Damage + Reproduciblity + Exploitability + Affected Users + Discoverability) / 5. Calculation always produces a number between 0 and 10. Higher the number means more serious the risk is.
+DREAD Risk = (Damage + Reproducibility + Exploitability + Affected Users + Discoverability) / 5. Calculation always produces a number between 0 and 10. Higher the number means more serious the risk is.
 
 Following is a customized mathematical approach to implement DREAD methodology:-
 
@@ -1110,7 +1059,7 @@ How easy is it to reproduce the threat exploit?
 What is needed to exploit this threat?
 
 * 2.5 = Advanced programming and networking knowledge, with custom or advanced attack tools.
-* 5 = Exploit exits in public, using available attack tools.
+* 5 = Exploit exists in public, using available attack tools.
 * 9 = A Web Application Proxy tool
 * 10 = Just a web browser
 
@@ -1134,7 +1083,7 @@ How easy is it to discover this threat?
 DREAD methodology can be customized to cater the needs of your application, during consultancy engagements it should be approved from the client before starting the security assessment so that after you perform the analysis the results produced by DREAD couldn’t be challenged.
 
 === Threat Intelligence
-This is the key methodology that every cyber security practictioner should be familiar with.  It ensures that one stays in sync with all the activites of threat actors and use that information to proactively protect their environments.
+This is the key methodology that every cyber security practitioner should be familiar with.  It ensures that one stays in sync with all the activities of threat actors and use that information to proactively protect their environments.
 
 ==== Search Engines
 
@@ -1174,23 +1123,23 @@ In summary, OTX acts as the "neighborhood watch" for the global intelligence com
 Unit 42 is the global threat intelligence team at Palo Alto Networks®
 
 .. Palo Alto Unit42 website: https://unit42.paloaltonetworks.com/ 
-.. Playbook: https://pan-unit42.github.io/playbook_viewer/ 
+.. Playbook: https://github.com/pan-unit42/playbook_viewer 
 
-https://www.packetstormsecurity.com
-https://www.securityfocus.com
+https://packetstorm.news/
+https://www.securityfocus.com (site dead: the domain no longer serves SecurityFocus content, it now serves an unrelated PSIRT.COM page)
 https://www.exploit-db.com
 
 ==== Cisco Talos
-Cisco Talos Intelligence Group is one of the largest commercial threat intelligence teams in the world, comprised of world-class researchers, analysits and engineers.  These teams are supposed by unrivaled telemetry and sophisticated systems to create accurate, rapid and actionable threat intelligence for Cisco Customers, products and services.  Talos defends Cisco customers against knowns and emerging threats, discovers new vulnerabilities in common software, and interdicts threats in the wild beofre they can further harm the internet at large.  Talos maintains the official rules sets of Snort.org, ClamAV, and SpanCop, in addition to releasing many open-source research and analysis tools.
+Cisco Talos Intelligence Group is one of the largest commercial threat intelligence teams in the world, comprised of world-class researchers, analysts and engineers.  These teams are supposed by unrivaled telemetry and sophisticated systems to create accurate, rapid and actionable threat intelligence for Cisco Customers, products and services.  Talos defends Cisco customers against knowns and emerging threats, discovers new vulnerabilities in common software, and interdicts threats in the wild before they can further harm the internet at large.  Talos maintains the official rules sets of Snort.org, ClamAV, and SpamCop, in addition to releasing many open-source research and analysis tools.
 
-Talos was formed by combining SourceFire's Vulnerability Research Team, the Cisco Threat Research and Communications group, and the Cisco Security Applications Group.  The combined expertise is backed by a sophisticated infrastrucutre, and Cisco's unrivaled telemetry of data that spans across networks, endpoints, cloud environments, virtual systems, and daily web and email traffic.
+Talos was formed by combining SourceFire's Vulnerability Research Team, the Cisco Threat Research and Communications group, and the Cisco Security Applications Group.  The combined expertise is backed by a sophisticated infrastructure, and Cisco's unrivaled telemetry of data that spans across networks, endpoints, cloud environments, virtual systems, and daily web and email traffic.
 
 Link: https://talosintelligence.com/ 
 
 ==== Sophos Labs
 
 
-Link: https://www.sophos.com/en-us/labs.aspx 
+Link: https://www.sophos.com/en-us/intelix 
 
 ==== STIX
 STIX (Structured Threat Information eXpression) was originally conceived as a language to describe cyber threat intelligence. This was groundbreaking at the time because it was the first language to provide a definition of cyber threat intelligence. Although it’s a bit of a fuzzy term, cyber threat intelligence generally describes information about adversaries and their behaviors that can inform defensive actions. For example, knowing that a certain adversary targets financial institutions by using specially crafted spear-phishing emails, and then delivers Trojans that will reach out to a certain set of websites that are known to be malicious, can be very helpful in defending against the attack. STIX captures that type of intelligence in a machine-readable form so that it can be shared among organizations and tools.
@@ -1198,9 +1147,9 @@ STIX (Structured Threat Information eXpression) was originally conceived as a la
 The DHS Office of Cybersecurity and Communications funded MITRE, beginning in 2012, to act as the technical developer of STIX and serve as a community facilitator to jumpstart STIX. Once some level of maturity was reached, STIX would be transitioned to an international standards body. That goal was realized in 2015 when governance of STIX was transitioned to OASIS, an international standards consortium. This was a big step for STIX and a big success for DHS, MITRE, and the community because it meant that STIX was on its way to becoming an international standard. Although DHS and MITRE continue to serve in several leadership positions in the CTI TC, the majority of the leadership and the vast majority of participants in the TC are from industry. In fact, the OASIS CTI TC was founded with more participants than any other TC in OASIS history. It's that community that led the development of STIX 2.0.
 
 ==== TAXII
-TAXII is a high-level protocol for moving cyber threat intelligence (primarily STIX) data around between systems and tools. We expect that, within the coming months, TAXII will be achieving this same milestone and opening its own public review period.
+TAXII is a high-level protocol for moving cyber threat intelligence (primarily STIX) data around between systems and tools. TAXII 2.0 was approved as an OASIS Committee Specification in July 2017, and STIX 2.1 and TAXII 2.1 were approved as OASIS Standards in June 2021. TAXII 2.x defines a RESTful API for exchanging CTI and replaces the original TAXII 1.x bindings.
 
-If you're interested in learning more about STIX 2.0 or TAXII 2.0, the documentation page is the best place to start.
+If you're interested in learning more, the OASIS STIX/TAXII documentation is the best place to start.
 
 ==== Tools
 
@@ -1210,7 +1159,7 @@ MISP - Open Source Threat Intelligence Platform & Open Standards For Threat Info
 Link: https://www.misp-project.org/
 
 === Threat Hunting
-Threat hunting is a relatively new focal area in information security.  Actively looking for C2C in your environment.  Firewalls, IDS/IPS, SIEM are not able to detect C2C.
+Threat hunting is a relatively new focal area in information security: actively looking for command and control (C2C) in your environment.  Firewalls, IDS/IPS and SIEM alone are poorly suited to detecting C2C; hunting depends on correlating DNS, proxy, flow and endpoint telemetry over time - beacon periodicity, anomalous FQDN counts and rare destinations.
 
 *Beacons*
 Looking for persistent outbound signal
@@ -1244,11 +1193,11 @@ Network sniffing tool, formerly called Bro.
 
 
 ==== Reference Sites
-. https://pentestmag.com/using-the-mitre-attck-navigator-for-intelligence-gathering-pre-purple-teaming/
+. https://pentestmag.com/using-the-mitre-attck-navigator-for-intelligence-gathering-pre-purple-teaming/ (link dead: HTTP 404, article no longer published)
 . https://www.activecountermeasures.com/raspberry_pi_sensor/
 . https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA10g000000ClarCAC
 . https://gist.github.com/MSAdministrator/7a61025263e279a740835da4b205e6d0
-. https://www.twistlock.com/2019/01/02/whitelisting-blacklisting-security-strategy/
+. https://www.twistlock.com/2019/01/02/whitelisting-blacklisting-security-strategy/ (link dead: redirects to the Prisma Cloud product page, the Prisma(Twistlock) blog post is no longer hosted)
 . https://en.wikipedia.org/wiki/Domain_fronting
 . https://www.bleepingcomputer.com/news/security/teamviewer-confirms-undisclosed-breach-from-2016/
 . https://www.linkedin.com/posts/kirtaroza_cyberthreatintelligence-note-paython-activity-6600672896148959232-J-r8/
@@ -1267,7 +1216,7 @@ Vulnerability: Is a weakness that allows a threat to compromise the security of 
 *Risk*: Likelihood of a threat source to exploit a vulnerability to target a critical asset and impact a business negatively.
 Controls, safeguards, countermeasures are implemented to reduce the risk.
 
-=== Bug Bounty / Crowsourced Security Platforms
+=== Bug Bounty / Crowdsourced Security Platforms
 . Hackerone
 . Bugcrowd
 . Synack
@@ -1292,12 +1241,12 @@ Controls, safeguards, countermeasures are implemented to reduce the risk.
 
 Here is a list of https://github.com/secunoid/InformationSecurity/blob/master/DFIRTools.adoc[DFIR Tools] that can be used when responding to incidents.
 
-Use https://github.com/secunoid/InformationSecurity/blob/master/Templates/SecurityThreatAssessment-IncidentResponseReport-Template-v01.odt[Security Threat Assessment & Incident Response Report Template] to establish an incident timeline and remeidation.
+Use https://github.com/secunoid/InformationSecurity/blob/master/Templates/SecurityThreatAssessment-IncidentResponseReport-Template-v01.odt[Security Threat Assessment & Incident Response Report Template] to establish an incident timeline and remediation.
 
 === Preparation
 . Know your tools, practise, practise, practise
 . Have procedures on when and how to use your tools
-. There are differences on how to respond to an incident based on based on environment, hence ensure you are familiar with the environment and know which tools to use.  You should have a playbook for each environment. Some to of environments are:
+. There are differences on how to respond to an incident based on environment, hence ensure you are familiar with the environment and know which tools to use.  You should have a playbook for each environment. Some to of environments are:
 .. On Premise
 .. Azure
 .. GCP
@@ -1332,7 +1281,7 @@ Following log types are important:
 . Events concerning services
 .. 7045 - Code for new service installed, should be a low frequency event.
 .. 7009 - Service failed to start, what should be running and is not.
-.. 7035/7036 - Services being tampered with for malicious purposes. Look for services that have no descrption, and have image path that is in a non standard directory.  DLL is in the same directory as exe, which is a side loading technique. Check for start type, if it is changed to 2, which is auto start. Type 10 means that the service is running under user account authority.
+.. 7035/7036 - Services being tampered with for malicious purposes. Look for services that have no description, and have image path that is in a non standard directory.  DLL is in the same directory as exe, which is a side loading technique. Check for start type, if it is changed to 2, which is auto start. Type 10 means that the service is running under user account authority.
 .. 601 - Attempt to install a service
 .. 7034 - Service has crashed unexpectedly
 . Events concerning schedules tasks
@@ -1341,7 +1290,7 @@ Following log types are important:
 .. 4701/4699 
 .. 4700 - A scheduled task has been enabled.
 
-Scheduled tasks with abnormal names or directories.  Attackers usually create a verly long task name.  Check the command syntax.
+Scheduled tasks with abnormal names or directories.  Attackers usually create a very long task name.  Check the command syntax.
 
 
 
@@ -1356,7 +1305,7 @@ Source: https://www.youtube.com/watch?v=NUD-LXUE4tM
 *Enterprise Architecture* is documentation describing the structure and behaviour of an enterprise including its information systems.  Also a process for describing an enterprise(including its information systems), then planning and governing changes to improve the integrity and flexibility of the enterprise.
 
 Frameworks provide guidelines on how to implement enterprise architecture.  Frameworks address following areas:
-* Content (strcuture, metamodel)
+* Content (structure, metamodel)
 * Process (activities)
 * Organization (roles, people)
 
@@ -1370,7 +1319,7 @@ Some of the frameworks are:
 
 Large organizations are complex, hence they can be broken down into following typical domains
 
-. Business (Why organization exisit, objectives, goals, strategic thinking, capabilities, processes, functions, organizatinal structure)
+. Business (Why organization exist, objectives, goals, strategic thinking, capabilities, processes, functions, organizational structure)
 . Data
 . Application(s)
 . Technology
@@ -1396,15 +1345,15 @@ It also helps to deliver security infrastructure solutions that help critical bu
 
 The SABSA methodology provides guidance for aligning architecture with business value, it also addresses a critical need for greater integration between security and enterprise architecture within organizations.
 
-With SABASA organizations can achieve that important risk reward balance using a range of frameworks, models, methods, and process to manage risk and measure performance.
+With SABSA organizations can achieve that important risk reward balance using a range of frameworks, models, methods, and process to manage risk and measure performance.
 
 The SABSA model is the key to this and covers the whole lifecycle of operational capabilities.  The SABSA model has six layers:
 
 . Contextual Architecture: The Business View (Business wisdom and business decision making)
-. Conceptual Architecture: The Architect's vision (The 'big picture', business attributes profiel and risk objectives)
+. Conceptual Architecture: The Architect's vision (The 'big picture', business attributes profile and risk objectives)
 . Logical Architecture: The Designers Vision (Information, services, processes, applications)
 . Physical Architecture: The builders/constructors view(Data mechanisms, infrastructure, platforms)
-. Component Architecture: The Trademan's View (Products, Tools, Specific Standards, Technologies)
+. Component Architecture: The Tradesman's View (Products, Tools, Specific Standards, Technologies)
 . Security Services Management Architecture: The Service Manager's view (Service management activities, processes and monitoring)
 
 Each of the layers of the architecture model are supported by a vertical analysis based on six key questions
@@ -1471,17 +1420,19 @@ Sources:
 
 === Key Functions
 
+Govern:: Sets and monitors the organisation's cybersecurity risk-management strategy, expectations and policy, and advises management on cybersecurity risk (added in CSF 2.0).
+
 Identify:: Involves determining your IT risks and securing the necessary budget and resources to defend your digital resources. Your decisions should be based on the contextualized threat intelligence you collect. In addition to assessing internal IT risk, this goal should include analyzing the security competence of third-party vendors and any customers with which you exchange data. It’s critical to identify those that represent an elevated risk to your organization’s systems and data. It’s also important to bring in threat intelligence on the risks your competitors face because you likely face similar threats.
 
 Protect:: Is about deploying the required security controls (technologies and processes) to defend your digital assets, and then validating that these controls align to the risks you identified. For example, controls should be applied to set up defenses against exploit kits, as well as undisclosed zero-day and embargoed vulnerabilities, as identified by your threat intelligence platform. You also need to safeguard against the exploitation of high-risk vulnerabilities in your technology stack.
 
-Detect:: Revolves around your ability to block attacks before they impact digital assets. Threat intelligence helps by enabling you to identify and research the evolution and trends of malware families with high risk to your organization. In addition to identifying the security patches to apply, you will also gain intelligence on which systems are most susceptible and which are being actively targeted and exploited.
+Detect:: Is about developing and implementing the appropriate activities to identify the occurrence of a cybersecurity event - continuous monitoring, analysis and anomaly detection. Blocking attacks before they impact assets is the Protect function. Threat intelligence helps by identifying and researching the malware families that pose the highest risk, which systems are most susceptible, and which are being actively targeted and exploited.
 
 Respond:: Refers to how fast your security team reacts to breaches; even the strongest security postures do not offer a 100% guarantee that cyberattacks will not succeed. Threat intelligence assists in the response process by evaluating the data exposure and the digital asset damage your organization is facing. This can then be reported to all affected parties and stakeholders — not only for remediation teams, but also for non-technical personnel who may need to prepare for the impact on day-to-day operations and the potential impact on vendors, clients, and perhaps even the overall market in which you operate.
 
 Recover:: Is all about how quickly the damage inflicted upon the organization’s technology stack and surrounding ecosystem can be mitigated, including any and all operations that must be restored as the security incidents are being closed out. Threat intelligence helps pinpoint the specific measures the security team should take in order to quarantine infected systems and inoculate the malicious elements coursing through the environment. The ultimate goal in the case of a breach, of course, is to quickly and safely restore the digital assets back to fully functioning systems with all security measures intact.
 
-Top two are proactive measures, and bottom three are reactive measures.
+CSF 2.0 organises outcomes into six Functions: Govern, Identify, Protect, Detect, Respond and Recover. Govern, added in CSF 2.0, is the organisational layer that sets and monitors cybersecurity risk strategy and policy.
 
 === SOC2
 
@@ -1514,8 +1465,8 @@ Top two are proactive measures, and bottom three are reactive measures.
 |The operational effectiveness of your Information Security Management System at a point in time
 
 |*Requirements*
-|80-100 controls to satisfy 35 criteria (for Security only)
-|10 requirements with 114 suggested controls
+|61 criteria in total; the 33 common criteria cover Security, which is always in scope (80-100 controls is one typical design, not an official count)
+|7 clauses (4-10) and 93 Annex A controls (ISO/IEC 27001:2022)
 
 |*Accreditation Body*
 |AICPA (American Institute of Certified Public Accountants)
@@ -1534,7 +1485,7 @@ Top two are proactive measures, and bottom three are reactive measures.
 |Recertification audit every 3 years and surveillance audit (“lighter audit”) annually between recertification audits
 |===
 
-nformation Security Management Systems (ISMS)
+Information Security Management Systems (ISMS)
 Perhaps the most significant difference between SOC 2 and ISO27001 is that the latter requires an Information Security Management System (ISMS).
 
 An ISMS is a management system focused on securing information. It reduces your risk of cyber attacks, helps you understand your threat landscape, and protects your confidentiality with policies, procedures, and technical controls defined and enforced within the system.
@@ -1543,11 +1494,11 @@ Your Chosen Markets
 If you’re getting requests for a SOC 2 report, chances are you’re working with US companies. If you’re asked for ISO 27001, you’ve probably gone international. If you are planning to expand in one of these markets, you may also need to expand your security program to comply with both.
 
 Requirements, Criteria, and Controls
-ISO 27001 has 10 requirements with 114 suggested controls, spanning encryption, firewalls, infosec policies, physical access controls, and much more. ISO 27001 Annex A is where you’ll find the prescriptive list of controls you can put in place to satisfy the requirements.
+ISO/IEC 27001:2022 has 7 normative clauses (4-10) and 93 Annex A controls in four themes - organisational 37, people 8, physical 14, technological 34 - spanning encryption, firewalls, infosec policies, physical access controls, and much more. (The 2013 edition had 114 controls across 14 domains.) ISO 27001 Annex A is where you’ll find the list of controls you can put in place to satisfy the requirements.
 
-For example, “10.2 – Demonstrate how the organization shall continually improve the suitability, adequacy and effectiveness of the information security management system” is a high-level requirement. It doesn’t specify how you demonstrate ongoing improvement, but it requires that you do demonstrate it.
+For example, “10.2 – Demonstrate how the organization shall continually improve the suitability, adequacy and effectiveness of the information security management system” is a high-level requirement (clause 10.2 of the 2013 edition; the 2022 edition reordered 10.1 and 10.2). It doesn’t specify how you demonstrate ongoing improvement, but it requires that you do demonstrate it.
 
-SOC 2, on the other hand, is a set of 64 criteria split across five trust services criteria (TSC) or categories. Your organization selects which TSC to include in your audit/report (with security being the foundational one, as it’s the largest in terms of the amount of individual criteria and the only required TSC to include in a SOC 2 audit/report). It’s important to note that these criteria are not controls, and so it is up to the organization to design and implement their own controls to satisfy these criteria. This means SOC 2 is much less prescriptive than ISO 27001 and more open for interpretation.
+SOC 2, on the other hand, is a set of 61 criteria split across five trust services criteria (TSC) or categories: the 33 common criteria cover Security, plus Availability 3, Confidentiality 2, Processing Integrity 5 and Privacy 18. Your organization selects which TSC to include in your audit/report (with security being the foundational one, as it’s the largest in terms of the amount of individual criteria and the only required TSC to include in a SOC 2 audit/report). It’s important to note that these criteria are not controls, and so it is up to the organization to design and implement their own controls to satisfy these criteria. This means SOC 2 is much less prescriptive than ISO 27001 and more open for interpretation.
 
 Audit Result: Attestation Report vs. Certification
 Once you’ve designed and implemented your controls to satisfy the SOC 2 criteria, you prove it by completing an audit with a licensed CPA firm, resulting in the official SOC 2 attestation report. There are two types of audits and reports: a SOC 2 Type I audit that covers the design of your controls at a single point-in-time and a SOC 2 Type II audit that attests to the design and operating effectiveness of your controls over a period of time (usually 6-12 months). Type II is more commonly requested by clients and (obviously) more extensive. Either type of SOC 2 audit results in an attestation report where the auditor gives an opinion on your compliance. The audit is conducted and the resulting report is generated annually – consistent with the period of time the report covers.
@@ -1557,7 +1508,7 @@ With ISO 27001, you’ll need a certification instead, which you receive after a
 It’s worth highlighting that with ISO 27001, you may only get a certificate, which your customers may like, but this doesn’t really describe what’s happening with specific controls at your organization. Therefore, companies often supplement their ISO 27001 certificate with a SOC 2 report, so their customers can also have the benefit of seeing the detailed system description and controls.
 
 Cost
-Getting compliant can get pricey and be time-consuming, but SOC 2 typically costs less because it doesn’t include an ISMS. Experts say the cost to become ISO 27001 compliant can be up to about 50% more than SOC 2.*
+Getting compliant can get pricey and be time-consuming, but SOC 2 typically costs less because it doesn’t include an ISMS. Experts say the cost to become ISO 27001 compliant can be up to about 50% more than SOC 2.
 
 <<<
 
@@ -1574,7 +1525,7 @@ image::knowyourapplication.png[title="Know your application"]
 
 The benefits of DEVSECOPS are:
 
-* Observability throughout the varios stages of a user story. IDEA --> CODE --> BUILD --> DEPLOY --> MANAGE --> LEARN
+* Observability throughout the various stages of a user story. IDEA --> CODE --> BUILD --> DEPLOY --> MANAGE --> LEARN
 * Traceability
 * Confidence
 * Compliance
@@ -1593,11 +1544,11 @@ Teams who are considering DevSecOps should think about:
 
 * Frameworks & Tools
 * Automating core security tasks
-* Embedding securit controls and processes
+* Embedding security controls and processes
 
 Five principles for Securing DevOps
 
-* Automate Security Into you DevOps process
+* Automate Security Into your DevOps process
 * Integration to fail quickly
 * No false Alarms
 * Build Security Champions
@@ -1605,18 +1556,20 @@ Five principles for Securing DevOps
 
 === OWASP Top 10 App Sec Risks
 
-. Injection
-. Broken Authentication
-. Sensitive Data Exposure
-. XML External Exposures (XXE)
-. Broken Access Control
-. Security Misconfiguration
-. Cross Site Scripting
-. Insecure Deserialization
-. Using component with known vulnerabilities
-. Insufficient Logging/Monitoring
+The list below is the OWASP Top 10:2025 (https://top10.owasp.org/2025/). It superseded the 2021 and 2017 editions, which had different categories.
 
-=== Real-Word Top 10 Attacks
+. A01:2025 - Broken Access Control
+. A02:2025 - Security Misconfiguration
+. A03:2025 - Software Supply Chain Failures
+. A04:2025 - Cryptographic Failures
+. A05:2025 - Injection
+. A06:2025 - Insecure Design
+. A07:2025 - Authentication Failures
+. A08:2025 - Software or Data Integrity Failures
+. A09:2025 - Security Logging and Alerting Failures
+. A10:2025 - Mishandling of Exceptional Conditions
+
+=== Real-World Top 10 Attacks
 
 . Direct Object Reference
 . Forceful Browsing
@@ -1624,9 +1577,9 @@ Five principles for Securing DevOps
 . Command Injection
 . Feature Abuse
 . Evasion Techniques
-. Subdomin Takeover
+. Subdomain Takeover
 . Misconfiguration
-. Cross Site Scription
+. Cross Site Scripting
 . SQL Injection 
 
 <<<
@@ -1645,7 +1598,7 @@ A documented process must be followed to ensure compliance to https://github.com
 * Compliance
 
 === Lines of Defence
-In 2013 The Institute of Internal Auditors released a position paper titled https://na.theiia.org/standards-guidance/Public%20Documents/PP%20The%20Three%20Lines%20of%20Defense%20in%20Effective%20Risk%20Management%20and%20Control.pdf/[The Three Lines of Defence In Effective Risk Management and Contol].  This paper highlighted how an organization can manage risk and how the risk gaps can be captured across the orgnization just in case it was missed at the front lines.
+In 2013 The Institute of Internal Auditors released a position paper titled https://na.theiia.org/standards-guidance/Public%20Documents/PP%20The%20Three%20Lines%20of%20Defense%20in%20Effective%20Risk%20Management%20and%20Control.pdf/[The Three Lines of Defence In Effective Risk Management and Control] (link dead: redirects to the IIA homepage, the 2013 paper is no longer hosted).  This paper highlighted how an organization can manage risk and how the risk gaps can be captured across the organization just in case it was missed at the front lines. (The IIA replaced this 2013 paper in 2020 with the Three Lines Model, which describes the roles of the governing body and management alongside the three lines; the 2013 paper is still useful for the idea of layered oversight.)
 
 If the frontline/operational teams miss it, then governance teams can pick it up, and if governance teams miss it then internal audit will catch that.  After internal audit it is the regulators.
 
@@ -1674,7 +1627,8 @@ Here are some **risk management frameworks** that organizations commonly use:
 .. ISO 31000 is a widely recognized international standard for risk management. It provides principles, a framework, and a process for managing risk. Organizations of any size, activity, or sector can use ISO 31000 to enhance their risk management practices. However, it cannot be used for certification purposes¹.
 
 . **Risk Management Framework (RMF)**:
-.. The RMF is a structured set of management goals and guidelines that define how an organization interacts with information security, privacy, and risk. It enables organizations to identify, assess, and analyze risk effectively. The RMF typically follows these steps:
+.. The RMF is a structured set of management goals and guidelines that define how an organization interacts with information security, privacy, and risk. It enables organizations to identify, assess, and analyze risk effectively. The RMF (NIST SP 800-37 Rev. 2) has seven steps - a preparatory step followed by the six main steps:
+... **Prepare**: Establish the context and priorities for managing security and privacy risk (added in Rev. 2).
 ... **Categorize**: Identify and categorize information systems based on their impact levels.
 ... **Select**: Select appropriate security controls.
 ... **Implement**: Implement the selected controls.
@@ -1734,7 +1688,7 @@ The benefits of IRM include:
 
 Overall, IRM enables organizations to manage risks in a more effective and efficient way, supporting long-term success and sustainability.
 
-=== Opertional Risk Management
+=== Operational Risk Management
 
 Operational risk management (ORM) is a systematic approach to identify, assess, and mitigate the risks associated with an organization's operations. It involves identifying potential risks, evaluating their likelihood and impact, and implementing controls to reduce or eliminate them. ORM aims to minimize losses and maximize opportunities, ensuring the organization can achieve its objectives.
 
@@ -1771,9 +1725,9 @@ Operational risk management, which entails incorporating operational risk manage
 === Compliance
 Compliance function ensures that all the Industry, Governmental,  & Financial requirements are adhered to.
 
-==== Assesment Tools
+==== Assessment Tools
 
-Automating security assessments using CloudBXPC-W3W-TYZ-9PP-BO4G Katana: https://www.microsoft.com/security/blog/2021/08/19/automating-security-assessments-using-cloud-katana/ 
+Automating security assessments using CloudBXPC-W3W-TYZ-9PP-BO4G Katana: https://www.microsoft.com/en-us/security/blog/2021/08/19/automating-security-assessments-using-cloud-katana/ 
 
 <<<
 == Observability
@@ -1793,29 +1747,29 @@ The image above depicts how you should organize your area, capability, and techn
 == Leadership
 Having the right leadership at every level is key to the success of an organization.  This starts all the way from the top.  Leading a team is just like tending to a garden, that needs constant grooming, support and care.  It is this capability that helps the leader identify any issues and correct them before they get out of control.
 
-Building high performing teams entirely depends on the leader.  The leader must understand they they have to deliverables are and then build their team based on business requriements to ensure alignment with business.
+Building high performing teams entirely depends on the leader.  The leader must understand they have to deliverables are and then build their team based on business requirements to ensure alignment with business.
 
-One, is that the leader hires team members who are domian experts and also have experience developing high performing teams.
+One, is that the leader hires team members who are domain experts and also have experience developing high performing teams.
 
 Two, is that the leader is also a domain expert and is willing to groom and coach team members into the role they need to be in.
 
-In each case leader is they key, they should know enough about business and domains to lead and coach the teams.
+In each case leader is the key, they should know enough about business and domains to lead and coach the teams.
 
 === Leader vs Manager
-A manager typically ensures tasks are assigned and delivered on time.  A leader on the other hand is someone who provides direction to the organization and the team.  A Leader invests time and energy in grooming and coaching their team members to be successful in their career at the current organization and also in their future endavours.
+A manager typically ensures tasks are assigned and delivered on time.  A leader on the other hand is someone who provides direction to the organization and the team.  A Leader invests time and energy in grooming and coaching their team members to be successful in their career at the current organization and also in their future endeavours.
 
 === Why do team members leave?
 Here are some of the reasons that might cause team members to leave an organization.
 
 ==== Not cultivating the team member
-Giving someone a title does not mean that they know exactly what is required.  To set the team member(s) for success the leader has to understand which key ingredients the team member is missing to fulfill the role.  Then come up with a plan to to coach them to build and/or strengthen those capabilities and slowly move them into higher roles.
+Giving someone a title does not mean that they know exactly what is required.  To set the team member(s) for success the leader has to understand which key ingredients the team member is missing to fulfill the role.  Then come up with a plan to coach them to build and/or strengthen those capabilities and slowly move them into higher roles.
 
 Inexperienced leaders often make this mistake of promoting a team member to a role without any coaching and skillset development.  Nine out of ten times, the leader has pretty much set the team member for failure and this also becomes the cause of stress and anxiety for the team member.  The team member ends up in meeting where they are expected for deliverables which they have never produced and have no idea on how to produce them.  Since the leader themselves are inexperienced they have no way of salvaging the situation either.
 
 Eventually team members start looking for ways out of the team or the organization.
 
 ==== Not listening to experienced team members
-Following are the situations when a leader does not listen to an experience team member: 
+Following are the situations when a leader does not listen to an experienced team member: 
 
 * Afraid of leading and bringing about the change, do not want to rock the boat
 * Are incapable of visualizing the big picture as they lack the knowledge and experience
@@ -1830,18 +1784,18 @@ It is the leaders role to ensure team members are engaged.  Engagement is brough
 * Ensures that the team is aware of the organizational goals and
 * Has put forth a plan for the team to execute upon
 * Engages with the team to track the progress and make changes as required
-* Ensures that their immediate teams, if they are managing multiple teams, are aware of of each other's goals and deliverables
+* Ensures that their immediate teams, if they are managing multiple teams, are aware of each other's goals and deliverables
 
 === Important qualities of a leader 
 Following are some of the qualities a leader should have: 
 
 * Domain Expert, which means the leader is able to: 
 ** Set vision/goals for the team
-** Provide career advise to team members
+** Provide career advice to team members
 ** Coach and train team members and set them up for success at the current organization and for their future
 ** Roll up the sleeves and work with the team
 ** Provide direction to the team
-** Leverage their past exeprience
+** Leverage their past experience
 * Understand the difference between Managing People vs Leading People
 * Good listener
 * Familiar with Project delivery methodologies
@@ -1868,7 +1822,7 @@ Following are some of the qualities a leader should have:
 	chsh -s /bin/bash <username>
 
 . Shrink partition
-.. Login to your system as root and open a terminal window.  Lets assume the paritition is /dev/xxx/yyy and is currently 40G, and you want to reduce it to 30G
+.. Login to your system as root and open a terminal window.  Lets assume the partition is /dev/xxx/yyy and is currently 40G, and you want to reduce it to 30G
 
 	df -k
 	unmount /dev/xxx/yyy
@@ -1923,7 +1877,7 @@ Some of the strategies and methodologies that a business implements are directly
 . Keep the team connected using Teams Chat and other means as per team norms.
 . Over communicate
 . Lock your computer when you walk away from your computer  (Windows Key + L)
-. Inform you team if you are going to be away from your computer for an extended period
+. Inform your team if you are going to be away from your computer for an extended period
 . Avoid multitasking
 
 *Leader*
@@ -1969,11 +1923,11 @@ All organizations who traditionally had brick and mortar presence are moving to 
 === What should I do to protect myself online?
 It is key that we practise good hygiene when using online services:
 
-* Use a password that is at least 13 characters long.  If the site allows, try to use a passphrase instead, such as "My cat does not chase mice!95"
+* Use a passphrase that is at least 15 characters long (8 is the minimum when multi-factor authentication is enabled) and unique to each site, such as "My cat does not chase mice!95" (change the phrase per site). NIST SP 800-63B recommends against forced composition rules and does not require periodic rotation.
 * Use a password manager to store your passwords this avoids the urge to write passwords on paper/yellow sticky notes.
 * No passwords can be same
 * Enable Multifactor Authentication where possible
-* Ensure you are using the latest versins of all software on your computers
+* Ensure you are using the latest versions of all software on your computers
 * When re-cycling or selling your electronic device make sure you factory reset it so that none of your information stays on it.
 * Think before you click on links.
 * Only open emails from people you know
@@ -1981,7 +1935,7 @@ It is key that we practise good hygiene when using online services:
 ** Windows Computers: Latest version of Windows10 and associated patches
 ** Apple Mac Computers: Latest version of Mac OS
 ** Apple iPad: : Latest version of iOS
-** Apple iPhones: Latest versino of iOS
+** Apple iPhones: Latest version of iOS
 ** Apple Watch: Latest version of WatchOS
 ** Android Phones: Latest version of Android OS
 ** Android Tablets: Latest version of the Android OS
@@ -1991,14 +1945,14 @@ It is key that we practise good hygiene when using online services:
 <<<
 == Powershell Reference
 
-. https://www.fireeye.com/blog/threat-research/2016/02/greater_visibilityt.html[Powershell Logging]
+. https://www.fireeye.com/blog/threat-research/2016/02/greater_visibilityt.html[Powershell Logging] (link dead: redirects to the Mandiant/Google Cloud Security page, the FireEye blog post is no longer hosted)
 . https://github.com/PowerShell[Powershell 7]
 . http://shop.oreilly.com/product/0636920024132.do[Windows Powershell Cookbook]
 . https://www.youtube.com/watch?v=plqpmZruOYk[Complete Powershell in one video-beginner to professional powershell scripting]
 . https://adamtheautomator.com/get-adobject/[Get-adobject]
 . https://lazywinadmin.com/[Lazy Windows Administrator]
 . https://www.windowscentral.com/how-create-and-run-your-first-powershell-script-file-windows-10[How to create and run a PowerShell script file on Windows 10]
-. https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/manage/component-updates/command-line-process-auditing[Command Line Process Auditing]
+. https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/component-updates/command-line-process-auditing[Command Line Process Auditing]
 . Configure IP Address on a computer
 
 	New-NetIPAddress -InterfaceAlias Ethernet -IPAddress 10.10.10.10 -PrefixLength 24 -DefaultGateway 10.10.10.1
@@ -2088,7 +2042,7 @@ It is key that we practise good hygiene when using online services:
 
 . Add FSMO Role to a new computer
 
-	Move-ADDirectoryServerOperationMasterRols - Identity NEW-DC -OperationMasterRole RIDMaster,InfrastrcutureMaster,DomainNamingMaster -Force
+	Move-ADDirectoryServerOperationMasterRoles - Identity NEW-DC -OperationMasterRole RIDMaster,InfrastructureMaster,DomainNamingMaster -Force
 
 . List all accounts where password is not set to expire
 
@@ -2105,7 +2059,7 @@ It is key that we practise good hygiene when using online services:
 
 . Assign VM Network
 
-	Get-VM -Name VMNAME | Get-VMNetworkAdapter | Connect-VMNetworkAdapter -Swtichname 'SWITCHNAME'
+	Get-VM -Name VMNAME | Get-VMNetworkAdapter | Connect-VMNetworkAdapter -SwitchName 'SWITCHNAME'
 
 . Checkpoint a VM
 
@@ -2292,12 +2246,12 @@ image::github3.png[]
 * Click to create repository 
 
 image::github4.png[] 
-* Follow instructions on the page displayed on you local computer which has ssh access to github.
+* Follow instructions on the page displayed on your local computer which has ssh access to github.
 
 === Creating a local folder on your computer
 
 * Change Directory to the root folder where you want the GIT repository to be stored
-* Clone the respository
+* Clone the repository
 
 	git clone <repository URL from git page>
 
@@ -2305,7 +2259,7 @@ image::github4.png[]
 After you have changed your github.com user name, you will have to relink all your local github repositories to the github on the web.  Here are the steps:
 
 . Open GitCMD or GitBASH
-. Change directory to the repository where you have cloned the respository from the web
+. Change directory to the repository where you have cloned the repository from the web
 . Check where does this repository points:
 
 	git remote -v
@@ -2324,10 +2278,10 @@ image::github-repo-new.png[]
 == Cheat Sheets
 . https://www.malwarearchaeology.com/cheat-sheets[Cheat Sheets to help you in configuring your systems]
 . https://cheatography.com/tag/ir/[IR Cheat Sheets]
-. https://digital-forensics.sans.org/community/cheat-sheets[SANS DFIR Community: Cheat Sheets]
+. https://www.sans.org/posters[SANS DFIR Community: Cheat Sheets]
 . https://zeltser.com/cheat-sheets[IT and Information Security Cheat Sheets]
 . https://www.sans.org/blog/4-cheat-sheets-for-malware-analysis/[4 Cheat Sheets for Malware Analysis]
-. https://www.andreafortuna.org/2017/07/03/volatility-my-own-cheatsheet-part-2-processes-and-dlls/[Volatility Cheatsheet]
+. https://andreafortuna.org/2017/07/03/volatility-my-own-cheatsheet-part-2-processes-and-dlls/[Volatility Cheatsheet]
 
 
 <<<
@@ -2353,7 +2307,7 @@ Below are the free reference before registration of OSCP
 > https://lnkd.in/f2-wBQJ
 > https://lnkd.in/fkFNATW
 
-Below are the reference for Buffer overflow and exploit developmet for OSCP
+Below are the reference for Buffer overflow and exploit development for OSCP
 > https://lnkd.in/fmmU_Uz
 > https://lnkd.in/fZDh9Vd
 
@@ -2394,40 +2348,40 @@ https://lnkd.in/f8ec7z5
 
 === By Pethuraj M
 
-Following references were posted on LinkedIn by https://www.pethuraj.in https://www.pethuraj.com 
+Following references were posted on LinkedIn by https://www.pethuraj.com 
 
 • 𝗔𝘄𝗲𝘀𝗼𝗺𝗲 𝗥𝗲𝘀𝗼𝘂𝗿𝗰𝗲𝘀 𝗙𝗼𝗿 𝗟𝗲𝗮𝗿𝗻𝗶𝗻𝗴 𝗛𝗮𝗰𝗸𝗶𝗻𝗴 & 𝗣𝗲𝗻𝘁𝗲𝘀𝘁𝗶𝗻𝗴
-http://tiny.cc/s5Ig
+http://tiny.cc/s5Ig (link dead: HTTP 404)
 
 • 𝗥𝗲𝘀𝗼𝘂𝗿𝗰𝗲𝘀-𝗳𝗼𝗿-𝗹𝗲𝗮𝗿𝗻𝗶𝗻𝗴-𝗛𝗮𝗰𝗸𝗶𝗻𝗴
-http://tiny.cc/7OiG
+http://tiny.cc/7OiG (link broken: short link recycled, now redirects to unrelated content)
 
 • 𝗘𝘁𝗵𝗶𝗰𝗮𝗹 𝗛𝗮𝗰𝗸𝗶𝗻𝗴 & 𝗖𝘆𝗯𝗲𝗿 𝘀𝗲𝗰𝘂𝗿𝗶𝘁𝘆 𝗕𝗶𝗯𝗹𝗲
-http://tiny.cc/0wGg
+http://tiny.cc/0wGg (link broken: short link recycled, now redirects to unrelated content)
 
 • 𝗖𝘆𝗯𝗲𝗿 𝗦𝗲𝗰𝘂𝗿𝗶𝘁𝘆 𝗥𝗲𝘀𝗼𝘂𝗿𝗰𝗲𝘀
-http://tiny.cc/m6Ig
+http://tiny.cc/m6Ig (link broken: short link recycled, now redirects to unrelated content)
 
 • 𝗔𝘄𝗲𝘀𝗼𝗺𝗲 𝗛𝗮𝗰𝗸𝗶𝗻𝗴 𝗥𝗲𝘀𝗼𝘂𝗿𝗰𝗲𝘀
-http://tiny.cc/pqJg
+http://tiny.cc/pqJg (link broken: short link recycled, now redirects to unrelated content)
 
 • 𝗲𝘁𝗵𝗶𝗰𝗮𝗹-𝗵𝗮𝗰𝗸𝗶𝗻𝗴-𝗿𝗲𝗽𝗼𝘀𝗶𝘁𝗼𝗿𝘆
-http://tiny.cc/IqYg
+http://tiny.cc/IqYg (link dead: HTTP 404)
 
 • 𝗙𝗿𝗲𝗲 𝗘𝘁𝗵𝗶𝗰𝗮𝗹 𝗛𝗮𝗰𝗸𝗶𝗻𝗴 𝗲𝗕𝗼𝗼𝗸𝘀
-http://tiny.cc/b6Rg
+http://tiny.cc/b6Rg (link dead: HTTP 404)
 
 
 #cybersecurity #hackerone #bugcrowd #wapt #pentest #security #hacking #pentesting #bugbounty #owasp #burpsuite #ceh #oscp #ethicalhacking #infosec
 
 == Terms Used
 [horizontal]
-ATT&CK:: Adversatial Tactics Techniques & Common Knowledge
+ATT&CK:: Adversarial Tactics Techniques & Common Knowledge
 APT:: Advanced Persistent Threat
 CTF:: Capture The Flag
 CTI:: Cyber Threat Intelligence
 EDR:: Endpoint Detection and Response
-ICS:: Industrial Conrol Systems
+ICS:: Industrial Control Systems
 IOC:: Indicators of Compromise
 LLMNR:: Link Local Multicast Name Resolution
 Med-jacking:: is a new kind of cybersecurity threat to health care systems. Medjacking involves hacking into medical devices using backdoors to access software on the device.
@@ -2435,12 +2389,12 @@ mDNS:: Multicast Domain Name System
 MDR:: Managed Detection and Response
 MSSP:: Managed Security Services Provider
 OCG:: Organized Criminal groups
-OSINT:: Open Source Inteligence Tools: Gathering odata from open source or readily and freely available sources
-PLC:: Programmagle Logic controller
+OSINT:: Open Source Intelligence Tools: Gathering data from open source or readily and freely available sources
+PLC:: Programmable Logic Controller
 SIGINT:: Signals Intelligence is the act of gathering information in transit by interception.
 Smishing:: Phishing through SMS
 TTP:: Techniques, Tactics, Procedures
-UEBA:: User Entity Behaviorial Analytics
+UEBA:: User Entity Behavioral Analytics
 Vishing:: Phishing through voice calls
 WPAD:: Web Proxy Auto Discovery Protocol
 
@@ -2448,7 +2402,7 @@ WPAD:: Web Proxy Auto Discovery Protocol
 [bibliography]
 == References & Links
 
-. Writing Position Papers: http://www.studygs.net/wrtstr9.htm 
+. Writing Position Papers: https://www.studygs.net/7-steps-to-master-the-art-of-writing-position-papers/ 
 . Cover Page graphic: https://www.pinterest.com/pin/352758583290504850/ 
 . https://www.avg.com/en/signal/what-is-malware[What is Malware?]
 . https://gowthams.gitbook.io/bughunter-handbook/[Bug Hunter Handbook]
