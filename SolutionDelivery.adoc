@@ -120,10 +120,10 @@ Following tools & technology are may be required to establish a successful proje
 * Requirements mangement & tracabillity tools such as: 
 ** Azure Dev Ops
 ** JIRA
-* Business Process Model & Notification (BPMN) Tools, such as:
+* Business Process Model & Notation (BPMN) Tools, such as:
 ** Camunda
 * Unified Modeling Language (UML) tools such as: 
-** Rational Rose Tools 
+** Rational Rose (discontinued; IBM no longer sells it - use a current UML tool such as Visual Paradigm, StarUML or draw.io)
 
 === Project Delivery Process
 This section outlines the process, key deliverables at each phase of the project delivery.

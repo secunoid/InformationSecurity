@@ -108,7 +108,7 @@ Its public to use with your own api keys
 ===== Footprinting
 
 ====== Bloodhound
-https://github.com/BloodHoundAD/Bloodhound/wiki[BloodHound] is a single page Javascript web application, built on top of Linkurious, compiled with Electron, with a Neo4j database fed by a PowerShell/C# ingestor.
+https://github.com/SpecterOps/BloodHound[BloodHound] Community Edition is a graph-based Active Directory analysis tool: a Go collection server, a React/Sigma.js front end and a PostgreSQL database (Neo4j optional), fed by the SharpHound/PowerShell ingestors. The original 2018 architecture description no longer applies; the old BloodHoundAD repository is now BloodHound-Legacy (archived).
 
 BloodHound uses graph theory to reveal the hidden and often unintended relationships within an Active Directory environment. Attacks can use BloodHound to easily identify highly complex attack paths that would otherwise be impossible to quickly identify. Defenders can use BloodHound to identify and eliminate those same attack paths. Both blue and red teams can use BloodHound to easily gain a deeper understanding of privilege relationships in an Active Directory environment.
 
@@ -185,12 +185,12 @@ Link: https://github.com/defaultnamehere/cookie_crimes
 ===== Post-Exploitation
 
 ====== Crackmapexec
-CrackMapExec (a.k.a CME) is a post-exploitation tool that helps automate assessing the security of large Active Directory networks. Built with stealth in mind, CME follows the concept of "Living off the Land": abusing built-in Active Directory features/protocols to achieve it's functionality and allowing it to evade most endpoint protection/IDS/IPS solutions.
+CrackMapExec (a.k.a CME) is a post-exploitation tool that helps automate assessing the security of large Active Directory networks. Built with stealth in mind, CME follows the concept of "Living off the Land": abusing built-in Active Directory features/protocols to achieve it's functionality and allowing it to evade most endpoint protection/IDS/IPS solutions. The original repository (byt3bl33d3r/CrackMapExec) was archived in December 2023; the maintained continuation is NetExec (nxc): https://github.com/Pennyw0rth/NetExec .
 
-Link: https://github.com/byt3bl33d3r/CrackMapExec
+Link: https://github.com/Pennyw0rth/NetExec
 
 Usage:
-	crackmapexec smb <IP Of Domain Controller> -u <username> -p '<password>'
+	nxc smb <IP Of Domain Controller> -u <username> -p '<password>'
 
 ====== PoshC2
 https://www.hackingarticles.in/command-control-poshc2/[PoshC2] is an open-source remote administration and post-exploitation framework that is publicly available on GitHub. The server-side components of the tool are primarily written in Python, while the implants are written in PowerShell. Although PoshC2 primarily focuses on Windows implantation, it does contain a basic Python dropper for Linux/macOS.
@@ -251,7 +251,7 @@ Link: https://ghidra-sre.org/
 
 ====== Gitleaks
 
-Link: https://github.com/zricethezav/gitleaks
+Link: https://github.com/gitleaks/gitleaks
 
 ====== Gobuster
 
@@ -298,14 +298,13 @@ jq is written in portable C, and it has zero runtime dependencies. You can downl
 
 jq can mangle the data format that you have into the one that you want with very little effort, and the program to do so is often shorter and simpler than you’d expect.
 
-More information here: https://stedolan.github.io/jq/
+More information here: https://jqlang.org/
 
 ====== Kali Linux
 
 [horizontal]
-Install ntpdate package:: sudo apt-get install ntpdate
-Sync date & time with ntp source:: sudo ntpdate in.pool.ntp.org
-Install all the tools on Kali:: sudo apt-get install kali-linux-full
+Sync date & time with NTP:: sudo timedatectl set-ntp true
+Install all the tools on Kali:: sudo apt-get install kali-linux-large
 Kali Tools Listing:: https://en.kali.tools/all/
 Update Kali:: sudo apt-get update; sudo apt-get dist-upgrade;sudo apt-get clean
 
@@ -423,7 +422,7 @@ Link: https://blog.netspi.com/tokenvator-a-tool-to-elevate-privilege-using-windo
 
 ====== TruffleHog
 
-Link: https://github.com/dxa4481/truffleHog
+Link: https://github.com/trufflesecurity/trufflehog
 
 ====== Wfuzz
 Wfuzz is a tool designed for bruteforcing Web Applications, it can be used for finding resources not linked (directories, servlets, scripts, etc), bruteforce GET and POST parameters for checking different kind of injections (SQL, XSS, LDAP,etc), bruteforce Forms parameters (User/Password), Fuzzing,etc.

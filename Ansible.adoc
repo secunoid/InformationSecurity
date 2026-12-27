@@ -28,8 +28,10 @@ This document covers using Ansible for managing operating systems, and network d
 <<<
 ==== To be organized
 
-. Check if Ansible can reach the end points: ansible all -m ping --private-key="~/.ssh/ansible.ppk" -u ansible
-. Check if Ansible can reach the end points in verbose mode: ansible all -m ping --private-key="~/.ssh/ansible.ppk" -u ansible -vvv
+. Check if Ansible can reach the end points: ansible all -m ping --private-key=~/.ssh/ansible -u ansible
+. Check if Ansible can reach the end points in verbose mode: ansible all -m ping --private-key=~/.ssh/ansible -u ansible -vvv
++
+NOTE: OpenSSH (Ansible's default connection plugin) cannot read PuTTY .ppk keys - convert the key with `puttygen key.ppk -O private-openssh -o ~/.ssh/ansible`, and do not quote the --private-key path or the shell will not expand `~`.
 . Run Ansible playbook on a target host: ansible-playbook -i elk-fedora, update-fedora.yaml -u ansible
 . How to Use Ansible: A Reference Guide https://www.digitalocean.com/community/cheatsheets/how-to-use-ansible-cheat-sheet-guide
 

@@ -68,7 +68,7 @@ https://github.com/TheHive-Project/Cortex/[Cortex] tries to solve a common probl
 Cortex, an open source and free software, has been created by TheHive Project for this very purpose. Observables, such as IP and email addresses, URLs, domain names, files or hashes, can be analyzed one by one or in bulk mode using a Web interface. Analysts can also automate these operations thanks to the Cortex REST API.
 
 === Cuckoo
-https://cuckoosandbox.org/[Cuckoo] Sandbox is the leading open source automated malware analysis system.You can throw any suspicious file at it and in a matter of minutes Cuckoo will provide a detailed report outlining the behavior of the file when executed inside a realistic but isolated environment.
+**Archived.** Cuckoo Sandbox (https://github.com/cuckoosandbox/cuckoo[cuckoosandbox/cuckoo]) has been read-only since 2022 and had no release since 2019. The maintained successor is CAPE Sandbox: https://github.com/kevoreilly/CAPEv2[CAPE]. As an automated malware analysis system, Cuckoo/CAPE takes a suspicious file and produces a detailed report of its behaviour when executed inside a realistic isolated environment.
 
 Malware is the swiss-army knife of cybercriminals and any other adversary to your corporation or organization.
 
@@ -130,7 +130,7 @@ LOKI Free IOC Scanner: http://www.nextron-systems.com/loki/
 
 Loki Github: http://github.com/Neo23x0/Loki
 
-Automating APT Scanning with Loki Scanner and Splunk: http://www.redblue.team/2017/04/automating-apt-scanning-with-loki.html
+Automating APT Scanning with Loki Scanner and Splunk: the original link (redblue.team, 2017) is no longer available (HTTP 410 Gone).
 
 === Red Ripper
 When you an image file, load them into red ripper.  Has plugins that you can run against a registry hive.
@@ -155,7 +155,7 @@ A windows system driver that captures events and sends them to eventlog. It can 
 . https://github.com/SwiftOnSecurity/[Swift on Security Sysmon Config file]
 
 === The Hive Project
-https://github.com/TheHive-Project[TheHive] is a scalable 4-in-1 open source and free Security Incident Response Platform designed to make life easier for SOCs, CSIRTs, CERTs and any information security practitioner dealing with security incidents that need to be investigated and acted upon swiftly. It is the perfect companion for MISP. You can synchronize it with one or multiple MISP instances to start investigations out of MISP events. You can also export an investigation's results as a MISP event to help your peers and partners detect and react to attacks you've dealt with. Additionally, when TheHive is used in conjunction with Cortex, security analysts and researchers can easily analyze hundred of observables at once using more than 100 analyzers, contain an incident or eradicate malware thanks to Cortex responders.
+https://github.com/TheHive-Project[TheHive] is a Security Incident Response Platform designed for SOCs, CSIRTs, CERTs and information security practitioners dealing with security incidents. The TheHive-Project repository was archived in October 2026 and TheHive is now distributed commercially by StrangeBee; Cortex (above) is the open-source analyser component. It is the perfect companion for MISP. You can synchronize it with one or multiple MISP instances to start investigations out of MISP events. You can also export an investigation's results as a MISP event to help your peers and partners detect and react to attacks you've dealt with. Additionally, when TheHive is used in conjunction with Cortex, security analysts and researchers can easily analyze hundred of observables at once using more than 100 analyzers, contain an incident or eradicate malware thanks to Cortex responders.
 
 === Volatility Framework
 Digital investigations had focused primarily on finding contraband within hard drive images. https://www.volatilityfoundation.org/[Volatility Foundation] introduced people to the power of analyzing the runtime state of a system using the data found in volatile storage (RAM). It also provided a cross-platform, modular, and extensible platform to encourage further work into this exciting area of research. Another major goal of the project was to encourage the collaboration, innovation, and accessibility to knowledge that had been common within the offensive software communities.
@@ -174,9 +174,9 @@ Volatility development is now supported by The Volatility Foundation, an indepen
 ** NTFS Driver - System Restore Driver should be check what is layered on top of it. It is called SR
 KBD Class driver, associated with Key logging driver.
 
-New Audit Viewer for Memoryze: https://www.fireeye.com/blog/threat-research/2008/11/new-audit-viewer-for-memoryze.html
+New Audit Viewer for Memoryze: the original FireEye link is dead (HTTP 530) - FireEye is now part of Trellix (https://www.trellix.com/). Memoryze was FireEye freeware.
 Forensics #2 / Windows Forensics using Redline: https://attackersmindset.com/2018/05/22/forensics-2-windows-forensics-using-redline/
-Redline user’s Guide: https://www.fireeye.com/content/dam/fireeye-www/services/freeware/ug-redline.pdf
+Redline user’s Guide: the original FireEye PDF link is dead (HTTP 530). Redline was FireEye freeware, now part of Trellix.
 
 === SOF ELK
 
@@ -199,7 +199,7 @@ Base64 endoded data is not human readable, but it is determinsitic, similar to r
 https://securityonion.net/[Security Onion] is a free and open source Linux distribution for intrusion detection, enterprise security monitoring, and log management. It includes Elasticsearch, Logstash, Kibana, Snort, Suricata, Zeek (formerly known as Bro), Wazuh, Sguil, Squert, CyberChef, NetworkMiner, and many other security tools. The easy-to-use Setup wizard allows you to build an army of distributed sensors for your enterprise in minutes!
 
 === Suricata
-https://suricata-ids.org/[Suricata] is a free and open source, mature, fast and robust network threat detection engine.
+https://suricata.io/[Suricata] is a free and open source, mature, fast and robust network threat detection engine.
 
 The Suricata engine is capable of real time intrusion detection (IDS), inline intrusion prevention (IPS), network security monitoring (NSM) and offline pcap processing.
 
@@ -219,7 +219,7 @@ Zeek helps organizations understand how their network is being used, supporting 
 Thanks to its network optimized programming language, vibrant open source community, and global footprint, Zeek provides the data and insights needed to tackle today’s toughest network challenges, in the enterprise, cloud, and industrial computing environments.
 
 === RITA
-https://www.blackhillsinfosec.com/projects/rita/[RITA] stands for Real Intelligence Threat Analytics.   It helps you to not look at individual TCP streams, but rather look at the communication as it relates to much larger timeframes.
+https://github.com/activecm/rita[RITA] stands for Real Intelligence Threat Analytics.   It helps you to not look at individual TCP streams, but rather look at the communication as it relates to much larger timeframes.
 
 RITA's specific goal in life is frequency analysis and beconing detection.  It also does black list analysis, long connection analysis. It uses median and average distribution of a mean.
 
